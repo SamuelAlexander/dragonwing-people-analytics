@@ -1,0 +1,28 @@
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+0:00:00.280777819  8987      0xb0cd380 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.280943871  8987      0xb0cd380 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.280996322  8987      0xb0cd380 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.281123778  8987      0xb0cd380 WARN                    v4l2 gstv4l2object.c:5409:gst_v4l2_object_probe_caps:<enc:src> Failed to probe pixel aspect ratio with VIDIOC_CROPCAP: Invalid argument
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 329 out of 329 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+0:00:02.264615136  8987 0xffff2c000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:02.269507168  8987      0xb0cd380 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:02.270124239  8987 0xffff2c000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:02.272899833  8987 0xffff2c003120 WARN               h264parse gsth264parse.c:2248:gst_h264_parse_update_src_caps:<parse> VUI framerate 24000.0 exceeds allowed maximum 30.1
+0:00:02.274397794  8987 0xffff2c003120 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<dec:sink> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:02.282590402  8987 0xffff2c003550 WARN                    v4l2 gstv4l2object.c:6385:gst_v4l2_object_poll:<dec> error: poll error 1: Success (0)
+0:00:02.282670615  8987 0xffff2c003120 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:sink:allocator> failed queueing buffer 1: Invalid argument
+0:00:02.282732963  8987 0xffff2c003120 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:sink> could not queue a buffer 1
+0:00:02.282738588  8987 0xffff2c003120 ERROR         v4l2bufferpool gstv4l2bufferpool.c:2297:gst_v4l2_buffer_pool_process:<dec:pool0:sink> failed to queue buffer
+0:00:02.282748901  8987 0xffff2c003120 WARN            v4l2videodec gstv4l2videodec.c:1152:gst_v4l2_video_dec_handle_frame:<dec> error: Failed to process frame.
+0:00:02.282755412  8987 0xffff2c003120 WARN            v4l2videodec gstv4l2videodec.c:1152:gst_v4l2_video_dec_handle_frame:<dec> error: Maybe be due to not enough memory or failing driver
+[IMSDK][[31mERROR[0m][PIPELINE][NOT_LINKED] demux:audio_0 [src, sometimes] caps={audio/mpeg, mpegversion=(int)4, framed=(boolean)true, stream-format=(string)raw, level=(string)2, base-profile=(string)lc, profile=(string)lc, codec_data=(buffer)1190, rate=(int)48000, channels=(int)2}
+0:00:02.287517696  8987 0xffff2c003120 WARN                 qtdemux qtdemux.c:7571:gst_qtdemux_loop:<demux> error: Internal data stream error.
+0:00:02.287566918  8987 0xffff2c003120 WARN                 qtdemux qtdemux.c:7571:gst_qtdemux_loop:<demux> error: streaming stopped, reason error (-5)
+0:00:02.291161367  8987 0xffff64001460 WARN          v4l2bufferpool gstv4l2bufferpool.c:759:gst_v4l2_buffer_pool_streamoff:<dec:pool0:sink> STREAMOFF failed with errno 22 (Invalid argument)
+0:00:02.291266270  8987 0xffff64001460 ERROR          v4l2allocator gstv4l2allocator.c:826:gst_v4l2_allocator_orphan:<dec:pool0:sink:allocator> error orphaning buffers buffers: Invalid argument
+frames=0 wall=2.1s end-to-end=0.0 FPS
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

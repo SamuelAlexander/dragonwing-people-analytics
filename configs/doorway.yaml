@@ -1,0 +1,14 @@
+# Two people through a single door, the second right behind the first.
+# Walking away from the camera, through the door, counts as in.
+name: doorway
+title: Office door
+camera: CAM 13
+confidence: 30
+lines:
+  - name: door
+    label: Door
+    a: [0.432, 0.666]    # door sill, foot of the left post
+    b: [0.569, 0.631]    # door sill, foot of the right post
+    in_dir: up
+    tailgate_s: 1.5
+    tailgate_lane: 1.0   # a single door is a single lane: any two people on it are together

@@ -1,0 +1,8 @@
+kind,t,target,hand_min,hand_max,app,pass
+zone,5.0,seats,3,4,3,True
+zone,10.0,seats,3,4,3,True
+zone,15.0,seats,3,4,2,True
+zone,20.0,seats,3,4,3,True
+zone,25.0,seats,3,4,2,True
+zone,30.0,seats,3,4,3,True
+zone,35.0,seats,3,4,2,True

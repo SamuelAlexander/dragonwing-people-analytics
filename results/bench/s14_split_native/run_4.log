@@ -1,0 +1,37 @@
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+0:00:00.148646339  8640      0x32346a0 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.148839789  8640      0x32346a0 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.148895366  8640      0x32346a0 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.149062095  8640      0x32346a0 WARN                    v4l2 gstv4l2object.c:5409:gst_v4l2_object_probe_caps:<enc:src> Failed to probe pixel aspect ratio with VIDIOC_CROPCAP: Invalid argument
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 329 out of 329 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+0:00:01.779703466  8640 0xffff58000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.790006365  8640      0x32346a0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.790815688  8640 0xffff58000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.793973234  8640 0xffff58002cf0 WARN               h264parse gsth264parse.c:2248:gst_h264_parse_update_src_caps:<parse> VUI framerate 24000.0 exceeds allowed maximum 30.1
+0:00:01.798043599  8640 0xffff58002cf0 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<dec:sink> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:01.811329553  8640 0xffff58003550 WARN                    v4l2 gstv4l2object.c:2472:gst_v4l2_object_get_streamparm:<dec:src> VIDIOC_G_PARM failed
+0:00:01.812192786  8640 0xffff58003550 WARN                    v4l2 gstv4l2object.c:3570:gst_v4l2_object_reset_compose_region:<dec:src> Failed to set default compose rectangle with VIDIOC_S_SELECTION: Invalid argument
+0:00:01.812737092  8640 0xffff58003120 WARN         qtimlvconverter mlvconverter.c:1739:gst_ml_video_converter_translate_video_caps:<pre> Unsupported format: NV12, falling back to RGB!
+0:00:01.944008308  8640 0xffff58000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.944062530  8640 0xffff58000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.944151911  8640 0xffff58000fa0 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<enc:src> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:01.944276606  8640 0xffff58000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.944284003  8640 0xffff58000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.944338277  8640 0xffff58000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.944344579  8640 0xffff58000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.944357341  8640 0xffff58000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.944362133  8640 0xffff58000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.945550386  8640 0xffff58003550 WARN                    v4l2 gstv4l2object.c:5022:gst_v4l2_object_set_compose:<dec:src> Failed to set compose rectangle with VIDIOC_S_SELECTION: Invalid argument
+0:00:02.004157211  8640 0xffff58003550 WARN          v4l2bufferpool gstv4l2bufferpool.c:1386:gst_v4l2_buffer_pool_dqbuf:<dec:pool0:src> Driver should never set v4l2_buffer.field to ANY
+frame: 1920x1080
+0:00:02.060160588  8640 0xffff58000fa0 WARN          v4l2bufferpool gstv4l2bufferpool.c:882:gst_v4l2_buffer_pool_start:<enc:pool0:src> Uncertain or not enough buffers, enabling copy threshold
+0:00:02.089215677  8640 0xffff58003980 WARN          v4l2bufferpool gstv4l2bufferpool.c:1386:gst_v4l2_buffer_pool_dqbuf:<enc:pool0:src> Driver should never set v4l2_buffer.field to ANY
+EVENT {"event": "line_cross", "scene": "door", "t": 4.0, "line": "entrance", "track": 14, "direction": "out", "ins": 0, "outs": 1, "inside": 0, "source": "clip.mp4", "frame": 95}
+EVENT {"event": "line_cross", "scene": "door", "t": 8.13, "line": "entrance", "track": 14, "direction": "out", "ins": 0, "outs": 2, "inside": 0, "source": "clip.mp4", "frame": 194}
+EVENT {"event": "line_cross", "scene": "door", "t": 9.93, "line": "entrance", "track": 12, "direction": "in", "ins": 1, "outs": 2, "inside": 0, "source": "clip.mp4", "frame": 237}
+EVENT {"event": "line_cross", "scene": "door", "t": 10.26, "line": "entrance", "track": 5, "direction": "out", "ins": 1, "outs": 3, "inside": 0, "source": "clip.mp4", "frame": 245}
+EVENT {"event": "line_cross", "scene": "door", "t": 14.89, "line": "entrance", "track": 20, "direction": "out", "ins": 1, "outs": 4, "inside": 0, "source": "clip.mp4", "frame": 356}
+EVENT {"event": "line_cross", "scene": "door", "t": 18.69, "line": "entrance", "track": 14, "direction": "in", "ins": 2, "outs": 4, "inside": 0, "source": "clip.mp4", "frame": 447}
+EVENT {"event": "line_cross", "scene": "door", "t": 23.02, "line": "entrance", "track": 2, "direction": "in", "ins": 3, "outs": 4, "inside": 0, "source": "clip.mp4", "frame": 551}

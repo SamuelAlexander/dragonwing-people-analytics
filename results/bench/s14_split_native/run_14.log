@@ -1,0 +1,32 @@
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+0:00:00.188682340  9084     0x22dd8fc0 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.188916001  9084     0x22dd8fc0 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.188994548  9084     0x22dd8fc0 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.189122420  9084     0x22dd8fc0 WARN                    v4l2 gstv4l2object.c:5409:gst_v4l2_object_probe_caps:<enc:src> Failed to probe pixel aspect ratio with VIDIOC_CROPCAP: Invalid argument
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 329 out of 329 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+0:00:01.418582016  9084 0xffff4c0013d0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.420349108  9084     0x22dd8fc0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.420594697  9084 0xffff4c0013d0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.422352465  9084 0xffff4c003120 WARN               h264parse gsth264parse.c:2248:gst_h264_parse_update_src_caps:<parse> VUI framerate 24000.0 exceeds allowed maximum 30.1
+0:00:01.423299609  9084 0xffff4c003120 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<dec:sink> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:01.428801680  9084 0xffff4c003550 WARN                    v4l2 gstv4l2object.c:2472:gst_v4l2_object_get_streamparm:<dec:src> VIDIOC_G_PARM failed
+0:00:01.429519903  9084 0xffff4c003550 WARN                    v4l2 gstv4l2object.c:3570:gst_v4l2_object_reset_compose_region:<dec:src> Failed to set default compose rectangle with VIDIOC_S_SELECTION: Invalid argument
+0:00:01.429928992  9084 0xffff4c001800 WARN         qtimlvconverter mlvconverter.c:1739:gst_ml_video_converter_translate_video_caps:<pre> Unsupported format: NV12, falling back to RGB!
+0:00:01.485700427  9084 0xffff4c000b70 WARN                 default v4l2-utils.c:189:gst_v4l2_error:<enc> error: Device '/dev/video33' has no supported format
+0:00:01.485739492  9084 0xffff4c000b70 WARN                 default v4l2-utils.c:192:gst_v4l2_error:<enc> error: Call to S_FMT failed for NV12 @ 1920x1080: Invalid argument
+0:00:01.485800694  9084 0xffff4c000b70 WARN            videoencoder gstvideoencoder.c:784:gst_video_encoder_setcaps:<enc> rejected caps video/x-raw, format=(string)NV12, width=(int)1920, height=(int)1080, framerate=(fraction)24000/1001, pixel-aspect-ratio=(fraction)1/1, colorimetry=(string)bt709, interlace-mode=(string)progressive
+0:00:01.485939974  9084 0xffff4c000b70 WARN                 default v4l2-utils.c:189:gst_v4l2_error:<enc> error: Device '/dev/video33' has no supported format
+0:00:01.485955131  9084 0xffff4c000b70 WARN                 default v4l2-utils.c:192:gst_v4l2_error:<enc> error: Call to S_FMT failed for NV12 @ 1920x1080: Invalid argument
+0:00:01.485983779  9084 0xffff4c000b70 WARN            videoencoder gstvideoencoder.c:784:gst_video_encoder_setcaps:<enc> rejected caps video/x-raw, format=(string)NV12, width=(int)1920, height=(int)1080, framerate=(fraction)24000/1001, pixel-aspect-ratio=(fraction)1/1, colorimetry=(string)bt709, interlace-mode=(string)progressive
+0:00:01.485993571  9084 0xffff4c000b70 WARN                GST_PADS gstpad.c:4416:gst_pad_peer_query:<qenc:src> could not send sticky events
+[IMSDK][[31mERROR[0m][PIPELINE][NOT_LINKED] demux:audio_0 [src, sometimes] caps={audio/mpeg, mpegversion=(int)4, framed=(boolean)true, stream-format=(string)raw, level=(string)2, base-profile=(string)lc, profile=(string)lc, codec_data=(buffer)1190, rate=(int)48000, channels=(int)2}
+frames=0 wall=1.4s end-to-end=0.0 FPS
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+Wed Dec 09 2026 08:30:14.754011: WARNING: Non-GPU dev. Using default alignment of 128
+Wed Dec 09 2026 08:30:14.771901: Initilized EGL display version: 1.5
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

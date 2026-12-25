@@ -1,0 +1,11 @@
+kind,target,truth,app,frames
+line_in,square,10,9,600
+line_out,square,1,1,600
+line_matched,all,11,9,600
+line_missed,all,0,2,600
+line_extra,all,0,1,600
+zone_mean,square,5.98,4.76,600
+zone_mae,square,0,1.26,600
+zone_within_1_pct,square,100,61.7,600
+zone_exact_pct,square,100,16.5,600
+zone_max_err,square,0,3,600

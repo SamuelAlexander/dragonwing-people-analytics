@@ -1,0 +1,25 @@
+# MOT17-04, a pedestrian street at night seen from a first floor. Ground truth for
+# every person, so the counts below are checked against exact numbers
+# (scripts/mot_eval.py). MOTChallenge data, CC BY-NC-SA 3.0.
+name: mot17-04
+title: Pedestrian street (MOT17-04)
+camera: CAM 12
+confidence: 30
+zones:
+  - name: street
+    label: On the street
+    # Near part of the street where feet are in view: from the shopfronts on the left (x 0) to
+    # just before the parked bicycle and the info sign on the right (x 0.90), down to y 0.95,
+    # above the band where the frame bottom cuts people off. A notch (x 0.31-0.41 below
+    # y 0.87) leaves out the lamp globe, which hides a person there for the whole clip.
+    # (Geometry review 2026-12-10 ended the zone at 0.90; that left people walking in plain
+    # view at the bottom left uncounted, so it runs to 0.95 round the globe.)
+    polygon: [[0.00, 0.68], [0.90, 0.68], [0.90, 0.95], [0.41, 0.95], [0.41, 0.87], [0.31, 0.87], [0.31, 0.95], [0.00, 0.95]]
+lines:
+  - name: street
+    label: Street
+    # y 0.66: the only band between 0.56 and 0.80 where nobody stands (a man stands at
+    # y 0.616 for the whole clip, 0.016 from the old line). From the left shopfront to the sign.
+    a: [0.03, 0.66]
+    b: [0.955, 0.66]
+    in_dir: down

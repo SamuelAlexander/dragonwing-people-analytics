@@ -1,0 +1,5 @@
+README Step 8 as written, from a real terminal (ssh -tt, docker exec -it), MX Brio at 1080p, 25 Dec 2026,
+governor schedutil, --output results/live/camera_25dec.mp4 (recording not kept: it shows a private room).
+frames=658 wall=24.4s end-to-end=27.0 FPS overlay=6.4 ms/frame
+Ctrl-C at 25 s: exit code 0 after 0.9 s
+ffprobe camera_25dec.mp4: h264 1920x1080 duration=22.700000 nb_frames=657

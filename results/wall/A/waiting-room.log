@@ -1,0 +1,124 @@
+governor=schedutil
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+0:00:00.116378584   656      0x8d99380 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.116542556   656      0x8d99380 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.116594436   656      0x8d99380 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.116696841   656      0x8d99380 WARN                    v4l2 gstv4l2object.c:5409:gst_v4l2_object_probe_caps:<enc:src> Failed to probe pixel aspect ratio with VIDIOC_CROPCAP: Invalid argument
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 329 out of 329 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+0:00:01.373955293   656 0xffff44000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.374094212   656 0xffff44000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.375124145   656 0xffff44001800 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.376197727   656 0xffff44001800 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.376574531   656      0x8d99380 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.376599845   656      0x8d99380 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.376892944   656 0xffff44000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.377027591   656 0xffff44000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.377085721   656 0xffff44001800 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.378196442   656 0xffff44001800 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.381524126   656 0xffff44003120 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<dec:sink> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:01.389253337   656 0xffff44003550 WARN                    v4l2 gstv4l2object.c:2472:gst_v4l2_object_get_streamparm:<dec:src> VIDIOC_G_PARM failed
+0:00:01.390201752   656 0xffff44003550 WARN                    v4l2 gstv4l2object.c:3570:gst_v4l2_object_reset_compose_region:<dec:src> Failed to set default compose rectangle with VIDIOC_S_SELECTION: Invalid argument
+0:00:01.390823838   656 0xffff440028c0 WARN         qtimlvconverter mlvconverter.c:1739:gst_ml_video_converter_translate_video_caps:<pre> Unsupported format: NV12, falling back to RGB!
+0:00:01.479491563   656 0xffff44003550 WARN          v4l2bufferpool gstv4l2bufferpool.c:1386:gst_v4l2_buffer_pool_dqbuf:<dec:pool0:src> Driver should never set v4l2_buffer.field to ANY
+frame: 1920x1080
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 0.12, "zone": "seats", "track": 1, "source": "clip.mp4", "frame": 1}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 0.12, "zone": "seats", "track": 3, "source": "clip.mp4", "frame": 1}
+0:00:01.626022306   656 0xffff44000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.626053402   656 0xffff44000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.626082467   656 0xffff44000fa0 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<enc:src> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:01.626133149   656 0xffff44000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.626137628   656 0xffff44000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.626157942   656 0xffff44000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.626162005   656 0xffff44000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.626171850   656 0xffff44000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.626175965   656 0xffff44000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.634916460   656 0xffff44000fa0 WARN          v4l2bufferpool gstv4l2bufferpool.c:882:gst_v4l2_buffer_pool_start:<enc:pool0:src> Uncertain or not enough buffers, enabling copy threshold
+0:00:01.651643896   656 0xffff440046a0 WARN          v4l2bufferpool gstv4l2bufferpool.c:1386:gst_v4l2_buffer_pool_dqbuf:<enc:pool0:src> Driver should never set v4l2_buffer.field to ANY
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 0.75, "zone": "seats", "track": 9, "source": "clip.mp4", "frame": 16}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 2.67, "zone": "seats", "track": 3, "stay_s": 0.5, "source": "clip.mp4", "frame": 62}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 4.25, "zone": "seats", "track": 5, "source": "clip.mp4", "frame": 100}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 4.5, "zone": "seats", "track": 11, "source": "clip.mp4", "frame": 106}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 5.12, "zone": "seats", "track": 2, "source": "clip.mp4", "frame": 121}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 5.75, "zone": "seats", "track": 4, "source": "clip.mp4", "frame": 136}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 6.58, "zone": "seats", "track": 15, "source": "clip.mp4", "frame": 156}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 6.62, "zone": "seats", "track": 14, "source": "clip.mp4", "frame": 157}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 6.67, "zone": "seats", "track": 1, "stay_s": 4.5, "source": "clip.mp4", "frame": 158}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 7.12, "zone": "seats", "track": 13, "source": "clip.mp4", "frame": 169}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 7.79, "zone": "seats", "track": 4, "stay_s": 0.0, "source": "clip.mp4", "frame": 185}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 8.71, "zone": "seats", "track": 15, "stay_s": 0.1, "source": "clip.mp4", "frame": 207}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 8.79, "zone": "seats", "track": 1, "source": "clip.mp4", "frame": 209}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 8.96, "zone": "seats", "track": 14, "stay_s": 0.3, "source": "clip.mp4", "frame": 213}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 9.75, "zone": "seats", "track": 14, "source": "clip.mp4", "frame": 232}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 10.17, "zone": "seats", "track": 2, "stay_s": 3.0, "source": "clip.mp4", "frame": 242}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 10.29, "zone": "seats", "track": 7, "source": "clip.mp4", "frame": 245}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 10.67, "zone": "seats", "track": 5, "stay_s": 4.4, "source": "clip.mp4", "frame": 254}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 11.38, "zone": "seats", "track": 1, "stay_s": 0.5, "source": "clip.mp4", "frame": 271}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 11.42, "zone": "seats", "track": 8, "source": "clip.mp4", "frame": 272}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 11.88, "zone": "seats", "track": 4, "source": "clip.mp4", "frame": 283}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 12.12, "zone": "seats", "track": 13, "stay_s": 3.0, "source": "clip.mp4", "frame": 289}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 12.21, "zone": "seats", "track": 15, "source": "clip.mp4", "frame": 291}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 12.5, "zone": "seats", "track": 7, "stay_s": 0.2, "source": "clip.mp4", "frame": 298}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 12.79, "zone": "seats", "track": 11, "stay_s": 6.2, "source": "clip.mp4", "frame": 305}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 13.54, "zone": "seats", "track": 3, "source": "clip.mp4", "frame": 323}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 13.54, "zone": "seats", "track": 14, "stay_s": 1.8, "source": "clip.mp4", "frame": 323}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 13.67, "zone": "seats", "track": 1, "source": "clip.mp4", "frame": 326}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 13.83, "zone": "seats", "track": 8, "stay_s": 0.4, "source": "clip.mp4", "frame": 330}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 15.17, "zone": "seats", "track": 14, "source": "clip.mp4", "frame": 362}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 15.21, "zone": "seats", "track": 18, "source": "clip.mp4", "frame": 363}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 15.54, "zone": "seats", "track": 15, "stay_s": 1.3, "source": "clip.mp4", "frame": 371}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 15.67, "zone": "seats", "track": 11, "source": "clip.mp4", "frame": 374}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 15.92, "zone": "seats", "track": 15, "source": "clip.mp4", "frame": 380}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 16.42, "zone": "seats", "track": 1, "stay_s": 0.8, "source": "clip.mp4", "frame": 392}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 16.75, "zone": "seats", "track": 4, "stay_s": 2.8, "source": "clip.mp4", "frame": 400}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 17.79, "zone": "seats", "track": 18, "stay_s": 0.5, "source": "clip.mp4", "frame": 425}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 18.25, "zone": "seats", "track": 6, "source": "clip.mp4", "frame": 436}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 18.42, "zone": "seats", "track": 11, "stay_s": 0.7, "source": "clip.mp4", "frame": 440}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 18.5, "zone": "seats", "track": 1, "source": "clip.mp4", "frame": 442}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 18.83, "zone": "seats", "track": 10, "source": "clip.mp4", "frame": 450}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 19.33, "zone": "seats", "track": 14, "stay_s": 2.1, "source": "clip.mp4", "frame": 462}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 20.62, "zone": "seats", "track": 6, "stay_s": 0.3, "source": "clip.mp4", "frame": 493}
+EVENT {"event": "dwell_over", "scene": "waiting-room", "t": 20.75, "zone": "seats", "track": 9, "limit_s": 20, "stay_s": 20.0, "source": "clip.mp4", "frame": 496}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 21.04, "zone": "seats", "track": 8, "source": "clip.mp4", "frame": 503}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 22.46, "zone": "seats", "track": 1, "stay_s": 1.9, "source": "clip.mp4", "frame": 537}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 22.54, "zone": "seats", "track": 7, "source": "clip.mp4", "frame": 539}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 23.0, "zone": "seats", "track": 18, "source": "clip.mp4", "frame": 550}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 23.42, "zone": "seats", "track": 8, "stay_s": 0.3, "source": "clip.mp4", "frame": 560}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 23.62, "zone": "seats", "track": 1, "source": "clip.mp4", "frame": 565}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 24.46, "zone": "seats", "track": 9, "stay_s": 21.7, "source": "clip.mp4", "frame": 585}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 24.92, "zone": "seats", "track": 10, "stay_s": 4.0, "source": "clip.mp4", "frame": 596}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 25.96, "zone": "seats", "track": 15, "stay_s": 8.0, "source": "clip.mp4", "frame": 621}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 26.12, "zone": "seats", "track": 1, "stay_s": 0.5, "source": "clip.mp4", "frame": 625}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 26.88, "zone": "seats", "track": 18, "stay_s": 1.8, "source": "clip.mp4", "frame": 643}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 27.38, "zone": "seats", "track": 10, "source": "clip.mp4", "frame": 655}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 27.92, "zone": "seats", "track": 4, "source": "clip.mp4", "frame": 668}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 28.33, "zone": "seats", "track": 1, "source": "clip.mp4", "frame": 678}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 30.12, "zone": "seats", "track": 7, "stay_s": 5.5, "source": "clip.mp4", "frame": 721}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 30.54, "zone": "seats", "track": 5, "source": "clip.mp4", "frame": 731}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 31.0, "zone": "seats", "track": 21, "source": "clip.mp4", "frame": 742}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 31.67, "zone": "seats", "track": 14, "source": "clip.mp4", "frame": 758}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 32.46, "zone": "seats", "track": 4, "stay_s": 2.5, "source": "clip.mp4", "frame": 777}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 32.58, "zone": "seats", "track": 3, "stay_s": 17.0, "source": "clip.mp4", "frame": 780}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 33.17, "zone": "seats", "track": 7, "source": "clip.mp4", "frame": 794}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 33.96, "zone": "seats", "track": 1, "stay_s": 3.6, "source": "clip.mp4", "frame": 813}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 34.21, "zone": "seats", "track": 14, "stay_s": 0.5, "source": "clip.mp4", "frame": 819}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 35.12, "zone": "seats", "track": 21, "stay_s": 2.1, "source": "clip.mp4", "frame": 841}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 35.29, "zone": "seats", "track": 14, "source": "clip.mp4", "frame": 845}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 36.58, "zone": "seats", "track": 21, "source": "clip.mp4", "frame": 876}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 36.88, "zone": "seats", "track": 9, "source": "clip.mp4", "frame": 883}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 36.88, "zone": "seats", "track": 7, "stay_s": 1.7, "source": "clip.mp4", "frame": 883}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 37.25, "zone": "seats", "track": 22, "source": "clip.mp4", "frame": 892}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 37.29, "zone": "seats", "track": 1, "source": "clip.mp4", "frame": 893}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 38.62, "zone": "seats", "track": 21, "stay_s": 0.0, "source": "clip.mp4", "frame": 925}
+EVENT {"event": "zone_enter", "scene": "waiting-room", "t": 38.75, "zone": "seats", "track": 26, "source": "clip.mp4", "frame": 928}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 39.0, "zone": "seats", "track": 9, "stay_s": 0.1, "source": "clip.mp4", "frame": 934}
+EVENT {"event": "zone_exit", "scene": "waiting-room", "t": 39.33, "zone": "seats", "track": 1, "stay_s": 0.0, "source": "clip.mp4", "frame": 942}
+frames=959 wall=14.3s end-to-end=66.8 FPS overlay=8.5 ms/frame
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+Thu Dec 10 2026 07:28:06.940781: WARNING: Non-GPU dev. Using default alignment of 128
+Thu Dec 10 2026 07:28:06.972773: Initilized EGL display version: 1.5
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

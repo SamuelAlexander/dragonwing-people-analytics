@@ -1,0 +1,8 @@
+# scripts/geometry_compare.py: old scene files vs configs/, same scoring (mot_eval.cut_alike)
+mot17-04 old: zone true 6.87 app 5.11 within_1_pct=44.5 line found 8 of 13 extra 1
+mot17-04 new: zone true 3.62 app 3.27 within_1_pct=97.4 line found 10 of 13 extra 0
+mot17-09 old: zone true 1.66 app 1.35 within_1_pct=93.1 line found 10 of 15 extra 2
+mot17-09 new: zone true 1.69 app 1.28 within_1_pct=84.8 line found 9 of 13 extra 1
+mot17-02 old: zone true 6.52 app 5.26 within_1_pct=59.5 line found 9 of 12 extra 1
+mot17-02 new: zone true 5.98 app 4.76 within_1_pct=61.7 line found 9 of 11 extra 1
+mot17-04 old, scored as first published (no cut_alike): within_1_pct=83.0

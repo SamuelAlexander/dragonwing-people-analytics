@@ -1,0 +1,16 @@
+# Passengers in and out of a station entrance, and how many went in.
+# Here the "door" is the top of the escalators down to the trains:
+# walking up the frame, onto the escalators, counts as in.
+name: door
+title: Station entrance
+camera: CAM 05
+confidence: 30
+# Geometry from the review of 2026-12-10 (drawn on the empty scene and every foot point).
+lines:
+  - name: entrance
+    label: Entrance
+    a: [0.30, 0.76]     # right edge of the kiosk, on the line between the pillar bases
+    b: [0.71, 0.76]     # base of the right-hand wall panel
+    in_dir: up
+    occupancy: true
+    occupancy_label: Net in

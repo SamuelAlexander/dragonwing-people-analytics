@@ -1,0 +1,9 @@
+# python3 scripts/pace.py results/<scene>/tracks.jsonl, 2026-12-10
+counter results/counter/tracks.jsonl: walkers' pace 1.65 body heights/s (1663 samples)
+concourse results/concourse/tracks.jsonl: walkers' pace 0.71 body heights/s (4987 samples)
+door results/door/tracks.jsonl: walkers' pace 0.38 body heights/s (2524 samples)
+gate results/gate/tracks.jsonl: walkers' pace 0.40 body heights/s (578 samples)
+queue results/queue/tracks.jsonl: walkers' pace 0.71 body heights/s (1415 samples)
+store-door results/store-door/tracks.jsonl: walkers' pace 0.51 body heights/s (293 samples)
+terminal results/terminal/tracks.jsonl: walkers' pace 0.36 body heights/s (1201 samples)
+waiting-room results/waiting-room/tracks.jsonl: walkers' pace 0.50 body heights/s (1889 samples)

@@ -1,0 +1,11 @@
+{
+  "event": "dwell_over",
+  "scene": "waiting-room",
+  "t": 20.75,
+  "zone": "seats",
+  "track": 9,
+  "limit_s": 20,
+  "stay_s": 20.0,
+  "source": "clip.mp4",
+  "frame": 496
+}

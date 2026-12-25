@@ -1,0 +1,36 @@
+{"event": "zone_enter", "scene": "mot17-09", "t": 1.03, "zone": "shopfront", "track": 3, "source": "clip.mp4", "frame": 30}
+{"event": "line_cross", "scene": "mot17-09", "t": 2.73, "line": "walk", "track": 3, "direction": "in", "ins": 1, "outs": 0, "inside": 1, "source": "clip.mp4", "frame": 81}
+{"event": "zone_enter", "scene": "mot17-09", "t": 4.8, "zone": "shopfront", "track": 2, "source": "clip.mp4", "frame": 143}
+{"event": "zone_exit", "scene": "mot17-09", "t": 4.87, "zone": "shopfront", "track": 3, "stay_s": 2.3, "source": "clip.mp4", "frame": 145}
+{"event": "zone_enter", "scene": "mot17-09", "t": 5.0, "zone": "shopfront", "track": 1, "source": "clip.mp4", "frame": 149}
+{"event": "zone_enter", "scene": "mot17-09", "t": 5.23, "zone": "shopfront", "track": 8, "source": "clip.mp4", "frame": 156}
+{"event": "line_cross", "scene": "mot17-09", "t": 5.67, "line": "walk", "track": 2, "direction": "out", "ins": 1, "outs": 1, "inside": 0, "source": "clip.mp4", "frame": 169}
+{"event": "line_cross", "scene": "mot17-09", "t": 5.93, "line": "walk", "track": 3, "direction": "out", "ins": 1, "outs": 2, "inside": 0, "source": "clip.mp4", "frame": 177}
+{"event": "zone_enter", "scene": "mot17-09", "t": 6.43, "zone": "shopfront", "track": 13, "source": "clip.mp4", "frame": 192}
+{"event": "zone_exit", "scene": "mot17-09", "t": 6.6, "zone": "shopfront", "track": 2, "stay_s": 0.3, "source": "clip.mp4", "frame": 197}
+{"event": "line_cross", "scene": "mot17-09", "t": 6.63, "line": "walk", "track": 17, "direction": "out", "ins": 1, "outs": 3, "inside": 0, "source": "clip.mp4", "frame": 198}
+{"event": "zone_enter", "scene": "mot17-09", "t": 6.67, "zone": "shopfront", "track": 3, "source": "clip.mp4", "frame": 199}
+{"event": "zone_enter", "scene": "mot17-09", "t": 7.03, "zone": "shopfront", "track": 2, "source": "clip.mp4", "frame": 210}
+{"event": "zone_enter", "scene": "mot17-09", "t": 7.27, "zone": "shopfront", "track": 16, "source": "clip.mp4", "frame": 217}
+{"event": "zone_enter", "scene": "mot17-09", "t": 7.63, "zone": "shopfront", "track": 17, "source": "clip.mp4", "frame": 228}
+{"event": "line_cross", "scene": "mot17-09", "t": 7.83, "line": "walk", "track": 2, "direction": "in", "ins": 2, "outs": 3, "inside": 0, "source": "clip.mp4", "frame": 234}
+{"event": "zone_enter", "scene": "mot17-09", "t": 8.27, "zone": "shopfront", "track": 14, "source": "clip.mp4", "frame": 247}
+{"event": "line_cross", "scene": "mot17-09", "t": 8.37, "line": "walk", "track": 1, "direction": "in", "ins": 3, "outs": 3, "inside": 0, "source": "clip.mp4", "frame": 250}
+{"event": "zone_exit", "scene": "mot17-09", "t": 8.57, "zone": "shopfront", "track": 8, "stay_s": 1.8, "source": "clip.mp4", "frame": 256}
+{"event": "line_cross", "scene": "mot17-09", "t": 8.6, "line": "walk", "track": 16, "direction": "in", "ins": 4, "outs": 3, "inside": 1, "source": "clip.mp4", "frame": 257}
+{"event": "line_cross", "scene": "mot17-09", "t": 9.0, "line": "walk", "track": 17, "direction": "in", "ins": 5, "outs": 3, "inside": 2, "source": "clip.mp4", "frame": 269}
+{"event": "zone_exit", "scene": "mot17-09", "t": 9.07, "zone": "shopfront", "track": 3, "stay_s": 0.9, "source": "clip.mp4", "frame": 271}
+{"event": "zone_exit", "scene": "mot17-09", "t": 9.13, "zone": "shopfront", "track": 13, "stay_s": 1.2, "source": "clip.mp4", "frame": 273}
+{"event": "zone_exit", "scene": "mot17-09", "t": 9.87, "zone": "shopfront", "track": 2, "stay_s": 1.3, "source": "clip.mp4", "frame": 295}
+{"event": "zone_exit", "scene": "mot17-09", "t": 10.1, "zone": "shopfront", "track": 14, "stay_s": 0.3, "source": "clip.mp4", "frame": 302}
+{"event": "zone_exit", "scene": "mot17-09", "t": 10.37, "zone": "shopfront", "track": 1, "stay_s": 3.8, "source": "clip.mp4", "frame": 310}
+{"event": "zone_exit", "scene": "mot17-09", "t": 10.53, "zone": "shopfront", "track": 16, "stay_s": 1.7, "source": "clip.mp4", "frame": 315}
+{"event": "zone_exit", "scene": "mot17-09", "t": 11.13, "zone": "shopfront", "track": 17, "stay_s": 2.0, "source": "clip.mp4", "frame": 333}
+{"event": "zone_enter", "scene": "mot17-09", "t": 12.53, "zone": "shopfront", "track": 20, "source": "clip.mp4", "frame": 375}
+{"event": "zone_enter", "scene": "mot17-09", "t": 12.57, "zone": "shopfront", "track": 8, "source": "clip.mp4", "frame": 376}
+{"event": "zone_enter", "scene": "mot17-09", "t": 14.03, "zone": "shopfront", "track": 13, "source": "clip.mp4", "frame": 420}
+{"event": "line_cross", "scene": "mot17-09", "t": 14.1, "line": "walk", "track": 8, "direction": "out", "ins": 5, "outs": 4, "inside": 1, "source": "clip.mp4", "frame": 422}
+{"event": "line_cross", "scene": "mot17-09", "t": 14.13, "line": "walk", "track": 13, "direction": "in", "ins": 6, "outs": 4, "inside": 2, "source": "clip.mp4", "frame": 423}
+{"event": "zone_exit", "scene": "mot17-09", "t": 15.3, "zone": "shopfront", "track": 20, "stay_s": 1.2, "source": "clip.mp4", "frame": 458}
+{"event": "zone_enter", "scene": "mot17-09", "t": 15.43, "zone": "shopfront", "track": 6, "source": "clip.mp4", "frame": 462}
+{"event": "zone_exit", "scene": "mot17-09", "t": 16.3, "zone": "shopfront", "track": 13, "stay_s": 0.7, "source": "clip.mp4", "frame": 488}

@@ -1,0 +1,14 @@
+# People on a station concourse: a head count of the open floor, with an event above a
+# set number. Detection-based counts fall behind in a packed crowd; this is for a busy
+# but moving concourse, not a crush.
+name: concourse
+title: Station concourse
+camera: CAM 08
+confidence: 30
+# Geometry from the review of 2026-12-10 (drawn on the empty scene and every foot point).
+zones:
+  - name: floor
+    label: On the concourse
+    polygon: [[0.30, 0.64], [0.725, 0.64], [0.725, 1.06], [0.285, 1.06]]
+    capacity: 25
+    grace_s: 1.0

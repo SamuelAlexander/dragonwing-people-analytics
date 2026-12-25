@@ -1,0 +1,5 @@
+{"event": "line_cross", "scene": "terminal", "t": 6.77, "line": "hall", "track": 1, "direction": "in", "ins": 1, "outs": 0, "inside": 1, "source": "clip.mp4", "frame": 201}
+{"event": "line_cross", "scene": "terminal", "t": 7.8, "line": "hall", "track": 3, "direction": "in", "ins": 2, "outs": 0, "inside": 2, "source": "clip.mp4", "frame": 232}
+{"event": "line_cross", "scene": "terminal", "t": 9.23, "line": "hall", "track": 9, "direction": "in", "ins": 3, "outs": 0, "inside": 3, "source": "clip.mp4", "frame": 275}
+{"event": "line_cross", "scene": "terminal", "t": 12.37, "line": "hall", "track": 7, "direction": "in", "ins": 4, "outs": 0, "inside": 4, "source": "clip.mp4", "frame": 369}
+{"event": "line_cross", "scene": "terminal", "t": 14.9, "line": "hall", "track": 13, "direction": "in", "ins": 5, "outs": 0, "inside": 5, "source": "clip.mp4", "frame": 445}

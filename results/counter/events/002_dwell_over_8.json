@@ -1,0 +1,11 @@
+{
+  "event": "dwell_over",
+  "scene": "counter",
+  "t": 10.23,
+  "zone": "counter",
+  "track": 8,
+  "limit_s": 10,
+  "stay_s": 10.0,
+  "source": "clip.mp4",
+  "frame": 306
+}

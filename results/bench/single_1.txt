@@ -1,0 +1,2 @@
+stream 1: frames=2067 wall=19.2s end-to-end=107.6 FPS overlay=6.3 ms/frame
+all 1 done in 20.5 s

@@ -1,0 +1,9 @@
+stream 1: frames=2067 wall=46.3s end-to-end=44.6 FPS overlay=15.7 ms/frame
+stream 2: frames=2067 wall=49.8s end-to-end=41.5 FPS overlay=16.9 ms/frame
+stream 3: frames=2067 wall=49.4s end-to-end=41.9 FPS overlay=16.6 ms/frame
+stream 4: frames=2067 wall=51.8s end-to-end=39.9 FPS overlay=17.5 ms/frame
+stream 5: frames=2067 wall=50.1s end-to-end=41.3 FPS overlay=16.6 ms/frame
+stream 6: frames=2067 wall=50.7s end-to-end=40.8 FPS overlay=16.8 ms/frame
+stream 7: frames=2067 wall=50.0s end-to-end=41.4 FPS overlay=16.6 ms/frame
+stream 8: frames=2067 wall=49.4s end-to-end=41.8 FPS overlay=15.7 ms/frame
+all 8 done in 59.6 s

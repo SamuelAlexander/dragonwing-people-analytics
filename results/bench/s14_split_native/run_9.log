@@ -1,0 +1,86 @@
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+0:00:00.262435395  8868     0x40246580 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.262597801  8868     0x40246580 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.262653481  8868     0x40246580 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.262792813  8868     0x40246580 WARN                    v4l2 gstv4l2object.c:5409:gst_v4l2_object_probe_caps:<enc:src> Failed to probe pixel aspect ratio with VIDIOC_CROPCAP: Invalid argument
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 329 out of 329 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+0:00:02.952452817  8868 0xffff38000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:02.953960830  8868     0x40246580 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:02.954717389  8868 0xffff38000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:02.959603327  8868 0xffff38000fa0 WARN               h264parse gsth264parse.c:2248:gst_h264_parse_update_src_caps:<parse> VUI framerate 24000.0 exceeds allowed maximum 30.1
+0:00:02.962477209  8868 0xffff38000fa0 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<dec:sink> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:02.973387490  8868 0xffff38003550 WARN                    v4l2 gstv4l2object.c:2472:gst_v4l2_object_get_streamparm:<dec:src> VIDIOC_G_PARM failed
+0:00:02.974225200  8868 0xffff38003550 WARN                    v4l2 gstv4l2object.c:3570:gst_v4l2_object_reset_compose_region:<dec:src> Failed to set default compose rectangle with VIDIOC_S_SELECTION: Invalid argument
+0:00:02.974780236  8868 0xffff38003120 WARN         qtimlvconverter mlvconverter.c:1739:gst_ml_video_converter_translate_video_caps:<pre> Unsupported format: NV12, falling back to RGB!
+0:00:03.199085325  8868 0xffff380013d0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:03.199127671  8868 0xffff380013d0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:03.199168143  8868 0xffff380013d0 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<enc:src> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:03.199235491  8868 0xffff380013d0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:03.199241845  8868 0xffff380013d0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:03.199282160  8868 0xffff380013d0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:03.199288567  8868 0xffff380013d0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:03.199301120  8868 0xffff380013d0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:03.199305599  8868 0xffff380013d0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:03.258514182  8868 0xffff38003550 WARN                    v4l2 gstv4l2object.c:5022:gst_v4l2_object_set_compose:<dec:src> Failed to set compose rectangle with VIDIOC_S_SELECTION: Invalid argument
+0:00:03.399580400  8868 0xffff38003550 WARN          v4l2bufferpool gstv4l2bufferpool.c:1386:gst_v4l2_buffer_pool_dqbuf:<dec:pool0:src> Driver should never set v4l2_buffer.field to ANY
+frame: 1920x1080
+0:00:03.485069727  8868 0xffff380013d0 WARN          v4l2bufferpool gstv4l2bufferpool.c:882:gst_v4l2_buffer_pool_start:<enc:pool0:src> Uncertain or not enough buffers, enabling copy threshold
+0:00:03.536249150  8868 0xffff38003980 WARN          v4l2bufferpool gstv4l2bufferpool.c:1386:gst_v4l2_buffer_pool_dqbuf:<enc:pool0:src> Driver should never set v4l2_buffer.field to ANY
+EVENT {"event": "line_cross", "scene": "door", "t": 4.0, "line": "entrance", "track": 14, "direction": "out", "ins": 0, "outs": 1, "inside": 0, "source": "clip.mp4", "frame": 95}
+0:00:06.064648309  8868 0xffff380013d0 WARN                    v4l2 gstv4l2object.c:6385:gst_v4l2_object_poll:<enc> error: poll error 1: Invalid argument (22)
+0:00:06.064775817  8868 0xffff380013d0 WARN            v4l2videoenc gstv4l2videoenc.c:950:gst_v4l2_video_enc_handle_frame:<enc> error: Failed to process frame.
+0:00:06.064786183  8868 0xffff380013d0 WARN            v4l2videoenc gstv4l2videoenc.c:950:gst_v4l2_video_enc_handle_frame:<enc> error: Maybe be due to not enough memory or failing driver
+0:00:06.064865094  8868 0xffff380013d0 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 8: Invalid argument
+0:00:06.064872855  8868 0xffff380013d0 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 8
+0:00:06.064900929  8868 0xffff380013d0 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 8: Invalid argument
+0:00:06.064906451  8868 0xffff380013d0 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 8
+0:00:06.064934109  8868 0xffff380013d0 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 7: Invalid argument
+0:00:06.064940672  8868 0xffff380013d0 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 7
+0:00:06.064952495  8868 0xffff380013d0 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 8: Invalid argument
+0:00:06.064956714  8868 0xffff380013d0 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 8
+0:00:06.064980049  8868 0xffff380013d0 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 6: Invalid argument
+0:00:06.064984424  8868 0xffff380013d0 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 6
+0:00:06.064995415  8868 0xffff380013d0 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 7: Invalid argument
+0:00:06.065000207  8868 0xffff380013d0 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 7
+0:00:06.065580035  8868 0xffff38003980 WARN                    v4l2 gstv4l2object.c:6385:gst_v4l2_object_poll:<enc> error: poll error 1: Success (0)
+[IMSDK][[31mERROR[0m][PIPELINE][NOT_LINKED] demux:audio_0 [src, sometimes] caps={audio/mpeg, mpegversion=(int)4, framed=(boolean)true, stream-format=(string)raw, level=(string)2, base-profile=(string)lc, profile=(string)lc, codec_data=(buffer)1190, rate=(int)48000, channels=(int)2}
+0:00:06.068601843  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<enc:pool0:src:allocator> failed queueing buffer 0: Invalid argument
+0:00:06.068675286  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<enc:pool0:src> could not queue a buffer 0
+0:00:06.068717215  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<enc:pool0:src:allocator> failed queueing buffer 0: Invalid argument
+0:00:06.068723414  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<enc:pool0:src> could not queue a buffer 0
+0:00:06.069624774  8868 0xffff70001460 WARN          v4l2bufferpool gstv4l2bufferpool.c:759:gst_v4l2_buffer_pool_streamoff:<enc:pool0:sink> STREAMOFF failed with errno 22 (Invalid argument)
+0:00:06.069698893  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 5: Invalid argument
+0:00:06.069707279  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 5
+0:00:06.069733687  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 8: Invalid argument
+0:00:06.069739416  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 8
+0:00:06.069763272  8868 0xffff70001460 WARN           v4l2allocator gstv4l2allocator.c:798:gst_v4l2_allocator_stop:<enc:pool0:sink:allocator> error releasing buffers buffers: Invalid argument
+0:00:06.069787909  8868 0xffff70001460 WARN          v4l2bufferpool gstv4l2bufferpool.c:759:gst_v4l2_buffer_pool_streamoff:<enc:pool0:src> STREAMOFF failed with errno 22 (Invalid argument)
+0:00:06.069804473  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:826:gst_v4l2_allocator_orphan:<enc:pool0:src:allocator> error orphaning buffers buffers: Invalid argument
+0:00:06.069829526  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 1: Invalid argument
+0:00:06.069834995  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 1
+0:00:06.069849007  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 6: Invalid argument
+0:00:06.069853642  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 6
+0:00:06.069876456  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 9: Invalid argument
+0:00:06.069881196  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 9
+0:00:06.069891926  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 7: Invalid argument
+0:00:06.069896353  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 7
+0:00:06.069924584  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 0: Invalid argument
+0:00:06.069929689  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 0
+0:00:06.069940940  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:src:allocator> failed queueing buffer 5: Invalid argument
+0:00:06.069945315  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:src> could not queue a buffer 5
+0:00:06.077156349  8868 0xffff70001460 WARN          v4l2bufferpool gstv4l2bufferpool.c:759:gst_v4l2_buffer_pool_streamoff:<dec:pool0:sink> STREAMOFF failed with errno 22 (Invalid argument)
+0:00:06.079976217  8868 0xffff70001460 WARN           v4l2allocator gstv4l2allocator.c:798:gst_v4l2_allocator_stop:<dec:pool0:sink:allocator> error releasing buffers buffers: Invalid argument
+0:00:06.080048930  8868 0xffff70001460 WARN          v4l2bufferpool gstv4l2bufferpool.c:759:gst_v4l2_buffer_pool_streamoff:<dec:pool0:src> STREAMOFF failed with errno 22 (Invalid argument)
+0:00:06.080103049  8868 0xffff70001460 WARN           v4l2allocator gstv4l2allocator.c:798:gst_v4l2_allocator_stop:<dec:pool0:src:allocator> error releasing buffers buffers: Invalid argument
+0:00:06.080934873  8868 0xffff70001460 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<enc:pool0:src:allocator> failed queueing buffer 2: Invalid argument
+0:00:06.080957322  8868 0xffff70001460 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<enc:pool0:src> could not queue a buffer 2
+frames=110 wall=5.9s end-to-end=18.5 FPS
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+Wed Dec 09 2026 08:30:10.711227: WARNING: Non-GPU dev. Using default alignment of 128
+Wed Dec 09 2026 08:30:10.774539: Initilized EGL display version: 1.5
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

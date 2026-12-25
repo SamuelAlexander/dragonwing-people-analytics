@@ -1,0 +1,9 @@
+# median person-box height (fraction of the frame) per scene, from results/<scene>/tracks.jsonl, confidence >= 30
+concourse median_height=0.163 boxes=17587
+counter median_height=0.179 boxes=5343
+door median_height=0.133 boxes=28209
+gate median_height=0.195 boxes=5082
+queue median_height=0.305 boxes=5954
+store-door median_height=0.433 boxes=714
+terminal median_height=0.164 boxes=3041
+waiting-room median_height=0.206 boxes=9448

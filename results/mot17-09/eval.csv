@@ -1,0 +1,11 @@
+kind,target,truth,app,frames
+line_in,walk,10,6,525
+line_out,walk,3,4,525
+line_matched,all,13,9,525
+line_missed,all,0,4,525
+line_extra,all,0,1,525
+zone_mean,shopfront,1.69,1.28,525
+zone_mae,shopfront,0,0.43,525
+zone_within_1_pct,shopfront,100,84.8,525
+zone_exact_pct,shopfront,100,79.0,525
+zone_max_err,shopfront,0,3,525

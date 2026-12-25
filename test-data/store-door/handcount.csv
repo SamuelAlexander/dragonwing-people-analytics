@@ -1,0 +1,3 @@
+kind,t,target,hand_min,hand_max
+line_in,,doors,4,4
+line_out,,doors,1,1

@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# ./verify: the project's pass/fail check, run before every handover.
+# Runs without the board: the scene engine's scenario tests, every scene file loads,
+# the recorded board runs replayed through the current logic must reproduce the
+# published counts (results/*/eval.csv), and the README lint.
+set -euo pipefail
+cd "$(dirname "$0")"
+PY=python3
+[ -x .venv/bin/python ] && PY=.venv/bin/python
+$PY scripts/tests/test_scene.py
+# Every scene with hand counts must have a published evaluation, and it must reproduce.
+for h in test-data/*/handcount.csv; do
+  s=$(basename "$(dirname "$h")")
+  [ -f "results/$s/eval.csv" ] || { echo "missing results/$s/eval.csv" >&2; exit 1; }
+done
+$PY scripts/evaluate.py --check
+# MOT17 scores need the ground truth, which stays outside the repository.
+if ls test-data/mot17-*/gt.jsonl > /dev/null 2>&1; then $PY scripts/mot_eval.py eval --check; fi
+if [ -f README.md ] && command -v check-prose > /dev/null; then check-prose README.md; fi
+# Every number in the README traces to a file through results/claims.tsv.
+if command -v check-claims > /dev/null; then check-claims .; fi
+# Every published image and video carries the corner mark (.brandignore lists what is
+# skipped, and why).
+BRAND=$HOME/Projects/studio/bin/check-brand
+if [ -x "$BRAND" ]; then
+  out=$("$BRAND" images media) || { echo "$out" | grep -v '^PASS'; exit 1; }
+  echo "$out" | tail -1
+fi
+echo "verify: ok"

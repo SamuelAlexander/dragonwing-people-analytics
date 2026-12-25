@@ -1,0 +1,21 @@
+# MOT17-09, a shopping street filmed at eye level. Ground truth for every person
+# (scripts/mot_eval.py). MOTChallenge data, CC BY-NC-SA 3.0.
+name: mot17-09
+title: Shopfront (MOT17-09)
+camera: CAM 10
+confidence: 30
+zones:
+  - name: shopfront
+    label: Outside the shop
+    # The pavement in front of the shop in perspective: the top edge follows the foot of the
+    # shopfront (door mat, then glass) from (0.10, 0.765) up to the pillar (0.56, 0.665).
+    # Bottom edge 0.95: only people whose feet are in the frame.
+    polygon: [[0.10, 0.765], [0.36, 0.705], [0.56, 0.665], [0.60, 0.665], [0.60, 0.95], [0.10, 0.95]]
+lines:
+  - name: walk
+    label: Pavement
+    # In front of the glass, clear of the pillar (x 0.565-0.60): at x 0.62 people stepped out
+    # from behind the pillar straight onto the line. From the foot of the glass to the frame bottom.
+    a: [0.47, 0.67]
+    b: [0.47, 1.00]
+    in_dir: right

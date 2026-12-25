@@ -1,0 +1,61 @@
+id	claim	kind	source	match	how
+# measured rows cite a file a program wrote (csv, json, log); a hand-made table is for the README, not a source. check-claims --help
+time	2 hours	estimate	-	-	my guess for a first build: board setup is Qualcomm's guide; the container pull and clip downloads dominate
+wait-limit	20 seconds	config	configs/waiting-room.yaml	dwell_limit_s: 20	the waiting area's limit
+hold	0.1 s	config	scripts/analytics.py	hold_s: float = 0.1	Line hold time
+disk	8 GB	estimate	-	-	image 4.0 GB + sample models 691 MB + clips 221 MB = 4.9 GB measured (rows image-size, models, clips); the rest is headroom for docker pull and output videos, my estimate
+clips	221 MB	measured	results/clip_facts.log	total_MB=220.7	scripts/clip_facts.sh: the seven shown clips
+gate-len	16-second	derived	-	-	494 frames / 29.97 FPS = 16.48 s (results/clip_facts.log, clip gate frames_rate=30000/1001,494)
+sheet	5 s	config	README.md	--sheet 5	the command shown in Step 4
+mot16	2.0 GB	measured	results/clip_facts.log	GB=1.954	scripts/clip_facts.sh: MOT16.zip
+mot17lab	10 MB	measured	results/clip_facts.log	MB=10.1	scripts/clip_facts.sh: MOT17Labels.zip
+live-target	30 FPS	config	scripts/explain.py	30 FPS, a live camera	the bar a stream must clear to stand in for a live camera
+single	144.3 FPS	measured	results/bench_log.csv	2026-12-25,single_1,1,1,default (1),hud,,144.3	streams.sh 1 door, 2026-12-25, 3 runs 144.3/143.7/144.3, median, start-up included
+single-runs	3 runs	measured	results/bench_log.csv	2026-12-25,single_3	rows single_1 to single_3, 2026-12-25
+s7	32.4 FPS	measured	results/bench_log.csv	performance,scripts/streams.sh 7 door results/bench-2026-12-25/s7,224.3,35.9,32.4,32.6	streams.sh 7 door; all_min_fps, the slowest while all ran
+s10	30.7 FPS	measured	results/bench_log.csv	performance,scripts/streams.sh 10 door results/bench-2026-12-25/s10_split --split,300.9,32.3,30.7,33.0	streams.sh 10 door --split; all_min_fps, the slowest while all ran
+s10b	30.8 FPS	measured	results/bench_log.csv	performance,scripts/streams.sh 10 door results/bench-2026-12-25/s10_split_b --split,299.1,33.1,30.8,33.0	the second run of 10; all_min_fps, the slowest while all ran
+s11	26.9 FPS	measured	results/bench_log.csv	performance,scripts/streams.sh 11 door results/bench-2026-12-25/s11_split --split,219.7,34.0,26.9,30.2	streams.sh 11 door --split; all_min_fps, the slowest while all ran
+s11b	28.6 FPS	measured	results/bench_log.csv	performance,scripts/streams.sh 11 door results/bench-2026-12-25/s11_split_b --split,302.8,31.5,28.6,30.1	the second run of 11; all_min_fps, the slowest while all ran
+s12	25.6 FPS	measured	results/bench_log.csv	performance,scripts/streams.sh 12 door results/bench-2026-12-25/s12_split --split,302.1,32.2,25.6,27.5	streams.sh 12 door --split; all_min_fps, the slowest while all ran
+s12n	32.8 FPS	measured	results/bench_log.csv	performance,scripts/streams.sh 12 door results/bench-2026-12-25/s12_split_native --split --overlay native,374.7,26.0,32.8,32.8	streams.sh 12 door --split --overlay native; all_min_fps, the slowest while all ran
+core-share	220 frames	derived	-	-	s6 on 2026-12-25: 6 x 2,067 frames / 56.3 s = 220.3 frames a second (bench_log.csv frames_per_wall_s)
+s10-n	10 streams	measured	results/bench_log.csv	performance,scripts/streams.sh 10 door results/bench-2026-12-25/s10_split --split,300.9,32.3,30.7,33.0	ten streams, slowest 30.7 and 30.8 FPS in two runs; all_min_fps, the slowest while all ran
+ov-low	18 ms	measured	results/bench-2026-12-25/s12_split/run_1.log	overlay=17.6	12 streams: fastest overlay
+ov-one	4 ms	measured	results/bench-2026-12-25/single_1/run_1.log	overlay=3.8	one stream
+ov-high	22 ms	measured	results/bench-2026-12-25/s12_split/run_6.log	overlay=21.7	12 streams: slowest overlay
+live-fps	26.1 FPS	measured	results/live/camera_1080p.log	end-to-end=26.1 FPS	as above
+queue-frames	5 frames	derived	-	-	5 zone rows in results/queue/eval.csv, t = 5 to 25 s
+waiting-frames	7 frames	derived	-	-	7 zone rows in results/waiting-room/eval.csv, t = 5 to 35 s
+terminal-len	15 s	measured	results/clip_facts.log	clip terminal duration=14.9s	scripts/clip_facts.sh
+concourse-frames	4 frames	derived	-	-	4 zone rows in results/concourse/eval.csv
+concourse-gap	9 s	derived	-	-	rows at t = 27, 36, 45, 54 s in results/concourse/eval.csv: 9 s apart
+m04-lines	10 of 13	measured	results/mot17-04/eval.csv	line_matched,all,13,10	mot_eval.py eval mot17-04
+m04-len	35 s	measured	results/clip_facts.log	clip mot17-04 duration=35.0s	scripts/clip_facts.sh
+m04-zone	97%	measured	results/mot17-04/eval.csv	zone_within_1_pct,street,100,97.4	mot_eval.py eval mot17-04
+m09-lines	9 of 13	measured	results/mot17-09/eval.csv	line_matched,all,13,9	mot_eval.py eval mot17-09
+m09-len	18 s	measured	results/clip_facts.log	clip mot17-09 duration=17.5s	scripts/clip_facts.sh
+m09-zone	85%	measured	results/mot17-09/eval.csv	zone_within_1_pct,shopfront,100,84.8	mot_eval.py eval mot17-09
+m02-lines	9 of 11	measured	results/mot17-02/eval.csv	line_matched,all,11,9	mot_eval.py eval mot17-02
+m02-zone	62%	measured	results/mot17-02/eval.csv	zone_within_1_pct,square,100,61.7	mot_eval.py eval mot17-02
+mot-lines	28 of 37	derived	-	-	rows m04-lines + m09-lines + m02-lines: 10 + 9 + 9 = 28 of 13 + 13 + 11 = 37
+image-size	4.0 GB	measured	results/board_facts.log	size=3.99GB	scripts/board_facts.sh: docker image ls (pending board slot)
+pp-default	5 most confident detections	measured	results/board_facts.log	Default: 5	scripts/board_facts.sh: gst-inspect-1.0 qtimlpostprocess (pending board slot)
+store-len	20 seconds	measured	results/clip_facts.log	clip store-door duration=19.8s	scripts/clip_facts.sh: the store clip
+m02-len	20 seconds	measured	results/clip_facts.log	clip mot17-02 duration=20.0s	scripts/clip_facts.sh: MOT17-02
+live-len	20 seconds	measured	results/live/camera_1080p.log	wall=19.5s	people_app.py --camera, recorded run
+zone-end	0.95	config	configs/mot17-02.yaml	bottom edge 0.95	the recommended zone end, used in the MOT17 scene files
+wr-ids	18 IDs	measured	results/waiting-room/dwell.log	track_ids=18	replay.py, zone events summarized
+wr-entries	42 times	measured	results/waiting-room/dwell.log	zone_enter events=42	as above
+wr-people	4 people	measured	results/waiting-room/eval.csv	zone,5.0,seats,3,4	my hand count on the new zone, 3 to 4 at every frame
+door-win-start	30 s	measured	results/door/eval.csv	line_in,30-50,entrance,2,5,3,True	evaluate.py door: hand count window 30 to 50 s
+door-win-end	50 s	measured	results/door/eval.csv	line_in,30-50,entrance,2,5,3,True	as above
+gate-missed	2 missed	measured	results/gate/eval.csv	line_in,,gates,3,3,2,False	evaluate.py gate: 3 real passages; the app counts 2, one of them false (replay.py: crossings at 11.14 s and 15.85 s)
+queue-longest	2.6 seconds	measured	results/queue/stays.log	longest_stay_s=2.6	replay.py, zone_exit events
+models	691 MB	measured	results/board_facts.log	sample models: 691M	scripts/board_facts.sh: du -sh ~/Downloads/qimsdk_samples
+queue-short	1 frame	derived	-	-	results/queue/eval.csv: t = 25 s, app 0 against 1; the other 4 rows are in the range
+waiting-short	3 frames	derived	-	-	results/waiting-room/eval.csv: t = 15, 25 and 35 s, app 2 against 3 to 4
+concourse-short	2 frames	derived	-	-	results/concourse/eval.csv: t = 27 and 54 s short by 4 (9 against 13, 8 against 12); t = 36 and 45 s within 1
+doorway-gap	1.0 s	measured	results/doorway/events/events.jsonl	"gap_s": 1.04	run_scenes.sh doorway, 2026-12-25: the tailgate event on the AI-generated clip
+doorway-staged	0.67 s	derived	-	-	results/doorway/staged-gap.log: the two boxes' bottom centers cross the sill at frames 41 and 57, 16 frames at 24 FPS
+lane-default	0.15	config	scripts/scene.py	tailgate_lane: float = 0.15	the default share of the line; results/doorway/lane.log: 2 in and no alert with it on the doorway clip

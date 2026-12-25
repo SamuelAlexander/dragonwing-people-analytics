@@ -1,0 +1,38 @@
+# internal working files (never public)
+AGENTS.md
+CLAUDE.md
+PLAN.md
+NOTES.md
+HANDOFF.md
+SHOTLIST.md
+.claude/
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# big or licensed data stays in ~/Datasets
+data/
+datasets/
+# videos stay out of git (stock licences forbid redistributing raw files; size)
+test-data/**/*.mp4
+test-data/**/*.mov
+results/**/*.mp4
+results/**/run.log
+results/**/handcount/
+results/**/*.jpg
+images/src/*.jpg
+media/*.mp4
+media/*.gif
+media/*.png
+media/*.jpg
+media/thumbs/
+test-data/**/gt.jsonl
+images/src/how-it-works-raw.png
+images/src/assets/ground-*.png
+images/src/how-it-works-phone-raw.png
+
+# launch drafts stay local
+media/launch.md
+media/launch/

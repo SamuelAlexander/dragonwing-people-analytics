@@ -1,0 +1,2 @@
+{"event": "line_cross", "scene": "gate", "t": 11.14, "line": "gates", "track": 3, "direction": "in", "ins": 1, "outs": 0, "inside": 1, "source": "clip.mp4", "frame": 333}
+{"event": "line_cross", "scene": "gate", "t": 15.85, "line": "gates", "track": 11, "direction": "in", "ins": 2, "outs": 0, "inside": 2, "source": "clip.mp4", "frame": 474}

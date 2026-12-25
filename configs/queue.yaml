@@ -1,0 +1,16 @@
+# Queue length and estimated wait.
+# Coordinates are fractions of the frame: x from the left, y from the top.
+# A person is "in" a zone when the bottom-center of their box (their feet) is inside it.
+name: queue
+title: Security queue
+camera: CAM 01
+confidence: 30          # detector threshold, percent
+# Geometry from the review of 2026-12-10 (drawn on the empty scene and every foot point).
+zones:
+  - name: queue
+    label: In queue
+    polygon: [[0.00, 0.70], [0.645, 0.70], [0.655, 1.04], [0.00, 1.04]]   # the three front lanes: from stanchion row 3 to the camera
+    wait: true
+    wait_last: 5
+    min_stay_s: 1.5      # shorter stays don't count toward the wait
+    grace_s: 1.5

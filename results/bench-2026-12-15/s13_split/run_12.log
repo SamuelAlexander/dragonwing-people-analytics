@@ -1,0 +1,43 @@
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+0:00:00.843078814  5197     0x27f36300 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.843332040  5197     0x27f36300 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.843391363  5197     0x27f36300 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.843703703  5197     0x27f36300 WARN                    v4l2 gstv4l2object.c:5409:gst_v4l2_object_probe_caps:<enc:src> Failed to probe pixel aspect ratio with VIDIOC_CROPCAP: Invalid argument
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 329 out of 329 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+0:00:07.450302893  5197 0xffff24000fa0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:07.450369298  5197 0xffff24000fa0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:07.455740230  5197 0xffff24000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:07.463114316  5197     0x27f36300 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:07.463230930  5197     0x27f36300 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:07.466191210  5197 0xffff24000fa0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:07.466305323  5197 0xffff24000fa0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:07.483950861  5197 0xffff24003120 WARN               h264parse gsth264parse.c:2248:gst_h264_parse_update_src_caps:<parse> VUI framerate 24000.0 exceeds allowed maximum 30.1
+0:00:07.487457125  5197 0xffff24003120 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<dec:sink> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:07.547286423  5197 0xffff24003120 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:sink:allocator> failed queueing buffer 1: Invalid argument
+0:00:07.547320329  5197 0xffff24003120 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:sink> could not queue a buffer 1
+0:00:07.547325433  5197 0xffff24003120 ERROR         v4l2bufferpool gstv4l2bufferpool.c:2297:gst_v4l2_buffer_pool_process:<dec:pool0:sink> failed to queue buffer
+0:00:07.547335538  5197 0xffff24003120 WARN            v4l2videodec gstv4l2videodec.c:1152:gst_v4l2_video_dec_handle_frame:<dec> error: Failed to process frame.
+0:00:07.547341475  5197 0xffff24003120 WARN            v4l2videodec gstv4l2videodec.c:1152:gst_v4l2_video_dec_handle_frame:<dec> error: Maybe be due to not enough memory or failing driver
+0:00:07.549818583  5197 0xffff24003120 WARN                 qtdemux qtdemux.c:7571:gst_qtdemux_loop:<demux> error: Internal data stream error.
+0:00:07.549920145  5197 0xffff24003120 WARN                 qtdemux qtdemux.c:7571:gst_qtdemux_loop:<demux> error: streaming stopped, reason error (-5)
+0:00:07.550074206  5197 0xffff24003120 ERROR           v4l2videodec gstv4l2videodec.c:620:gst_v4l2_decoder_cmd:<dec> Failed to send decoder command 1 with flags 0 for '/dev/video32'. (Invalid argument)
+0:00:07.550124518  5197 0xffff24003120 ERROR          v4l2allocator gstv4l2allocator.c:1280:gst_v4l2_allocator_qbuf:<dec:pool0:sink:allocator> failed queueing buffer 2: Invalid argument
+0:00:07.550166548  5197 0xffff24003120 ERROR         v4l2bufferpool gstv4l2bufferpool.c:1255:gst_v4l2_buffer_pool_qbuf:<dec:pool0:sink> could not queue a buffer 2
+0:00:07.550170975  5197 0xffff24003120 ERROR         v4l2bufferpool gstv4l2bufferpool.c:2297:gst_v4l2_buffer_pool_process:<dec:pool0:sink> failed to queue buffer
+[IMSDK][[31mERROR[0m][PIPELINE][NOT_LINKED] demux:audio_0 [src, sometimes] caps={audio/mpeg, mpegversion=(int)4, framed=(boolean)true, stream-format=(string)raw, level=(string)2, base-profile=(string)lc, profile=(string)lc, codec_data=(buffer)1190, rate=(int)48000, channels=(int)2}
+0:00:07.556685540  5197 0xffff24003120 WARN            videodecoder gstvideodecoder.c:3142:gst_video_decoder_prepare_finish_frame:<dec> decreasing timestamp (0:00:00.083416666 < 0:00:00.208541666)
+0:00:07.659067554  5197 0xffff24000b70 WARN              aggregator gstaggregator.c:640:gst_aggregator_push_mandatory_events:<mix:src> Sending stream start event failed
+0:00:07.659112345  5197 0xffff24000b70 WARN              aggregator gstaggregator.c:650:gst_aggregator_push_mandatory_events:<mix:src> Sending caps event failed
+0:00:07.659132709  5197 0xffff24000b70 WARN              aggregator gstaggregator.c:650:gst_aggregator_push_mandatory_events:<mix:src> Sending caps event failed
+0:00:07.678095733  5197 0xffff5c001460 WARN          v4l2bufferpool gstv4l2bufferpool.c:759:gst_v4l2_buffer_pool_streamoff:<dec:pool0:sink> STREAMOFF failed with errno 22 (Invalid argument)
+0:00:07.678170159  5197 0xffff5c001460 ERROR          v4l2allocator gstv4l2allocator.c:826:gst_v4l2_allocator_orphan:<dec:pool0:sink:allocator> error orphaning buffers buffers: Invalid argument
+frames=0 wall=6.9s end-to-end=0.0 FPS overlay=0.0 ms/frame
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+Tue Dec 15 2026 06:01:29.751951: WARNING: Non-GPU dev. Using default alignment of 128
+Tue Dec 15 2026 06:01:29.902840: Initilized EGL display version: 1.5
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

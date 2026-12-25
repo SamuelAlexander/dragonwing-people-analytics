@@ -1,0 +1,8 @@
+stream 1: frames=2067 wall=33.7s end-to-end=61.3 FPS overlay=10.6 ms/frame
+stream 2: frames=2067 wall=35.7s end-to-end=57.9 FPS overlay=11.1 ms/frame
+stream 3: frames=2067 wall=36.0s end-to-end=57.3 FPS overlay=11.3 ms/frame
+stream 4: frames=2067 wall=36.4s end-to-end=56.7 FPS overlay=11.2 ms/frame
+stream 5: frames=2067 wall=35.6s end-to-end=58.0 FPS overlay=10.8 ms/frame
+stream 6: frames=2067 wall=35.3s end-to-end=58.5 FPS overlay=10.4 ms/frame
+all 6 done in 43.0 s
+all 6 at once for 22.5 s: slowest 54.0, mean 55.0, fastest 56.4 FPS

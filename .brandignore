@@ -1,0 +1,7 @@
+# check-brand skips these. images/src/ holds the how-it-works diagram's source thumbnails:
+# they sit inside a frame that carries its own mark (one mark per frame), never published alone.
+images/src/
+# The red block at about 31.5 s of the scenes reel is the airport's own red Passport Control
+# sign in the footage, not our overlay.
+media/scenes_16x9.mp4  rule:state-fill  # the airport's own red Passport Control sign at 31.5 s, not our overlay
+media/scenes_4x3.mp4  rule:state-fill  # the airport's own red Passport Control sign at 31.5 s, not our overlay

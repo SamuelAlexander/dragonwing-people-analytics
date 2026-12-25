@@ -1,0 +1,13 @@
+# Every scene re-run on the board, 2026-12-15, with the current overlay (scripts/hud.py).
+# IQ-9075, qimsdk-people container (QIM SDK 2.1 image), governor schedutil (not pinned).
+# Command per scene, inside the container: people_app.py --scene configs/<scene>.yaml --input test-data/<scene>/clip.mp4 --output ... --events ... --log ...
+# (scripts/run_scenes.sh does the same). Track logs came out byte-identical to the committed results/<scene>/tracks.jsonl.
+queue frames=697 wall=6.1s end-to-end=113.7 FPS overlay=4.9 ms/frame
+waiting-room frames=959 wall=8.8s end-to-end=108.7 FPS overlay=5.3 ms/frame
+store-door frames=592 wall=4.4s end-to-end=133.7 FPS overlay=4.3 ms/frame
+door frames=2067 wall=14.6s end-to-end=141.6 FPS overlay=3.9 ms/frame
+gate frames=494 wall=4.4s end-to-end=112.3 FPS overlay=4.2 ms/frame
+terminal frames=446 wall=3.9s end-to-end=114.8 FPS overlay=4.0 ms/frame
+concourse frames=1422 wall=13.7s end-to-end=103.6 FPS overlay=6.2 ms/frame
+mot17-04 frames=1050 wall=11.2s end-to-end=93.8 FPS overlay=6.2 ms/frame
+mot17-09 frames=525 wall=5.6s end-to-end=94.3 FPS overlay=6.1 ms/frame

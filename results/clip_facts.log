@@ -1,0 +1,15 @@
+# scripts/clip_facts.sh, 2026-12-10
+clip concourse duration=56.9s frames_rate=25/1,1422 bytes=39731907
+clip counter duration=17.0s frames_rate=30/1,510 bytes=11536417
+clip door duration=86.2s frames_rate=24000/1001,2067 bytes=51992869
+clip gate duration=16.5s frames_rate=30000/1001,494 bytes=11276983
+clip mot17-02 duration=20.0s frames_rate=30/1,600 bytes=38331110
+clip mot17-04 duration=35.0s frames_rate=30/1,1050 bytes=70223696
+clip mot17-09 duration=17.5s frames_rate=30/1,525 bytes=40859808
+clip queue duration=27.9s frames_rate=25/1,697 bytes=34162505
+clip store-door duration=19.8s frames_rate=30000/1001,592 bytes=14222087
+clip terminal duration=14.9s frames_rate=30/1,446 bytes=40264933
+clip waiting-room duration=40.0s frames_rate=24/1,959 bytes=29109613
+clips shown (concourse door gate queue store-door terminal waiting-room): total_bytes=220760897 total_MB=220.7
+archive MOT16.zip bytes=1954509127 GB=1.954 MB=1954.5
+archive MOT17Labels.zip bytes=10107022 GB=.010 MB=10.1

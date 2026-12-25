@@ -1,0 +1,3 @@
+kind,t,target,hand_min,hand_max,app,pass
+line_in,30-50,entrance,2,5,3,True
+line_out,30-50,entrance,0,0,0,True

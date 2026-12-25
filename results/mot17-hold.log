@@ -1,0 +1,20 @@
+# mot_eval.py eval mot17-04 --hold 0.0
+line_matched,all,13,10,1050
+line_extra,all,0,5,1050
+# mot_eval.py eval mot17-09 --hold 0.0
+line_matched,all,13,10,525
+line_extra,all,0,2,525
+# mot_eval.py eval mot17-02 --hold 0.0
+line_matched,all,11,9,600
+line_extra,all,0,4,600
+# mot_eval.py eval mot17-04 --hold 0.1
+line_matched,all,13,10,1050
+line_extra,all,0,0,1050
+# mot_eval.py eval mot17-09 --hold 0.1
+line_matched,all,13,9,525
+line_extra,all,0,1,525
+# mot_eval.py eval mot17-02 --hold 0.1
+line_matched,all,11,9,600
+line_extra,all,0,1,600
+total hold_s=0.0: found 29 of 37 true crossings, 11 false crossings
+total hold_s=0.1: found 28 of 37 true crossings, 2 false crossings

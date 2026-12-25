@@ -1,0 +1,5 @@
+# The store doors with an earlier line across the threshold, a [0.30, 0.86] to b [0.48, 0.91], in_dir up,
+# and with the line on the pavement (configs/store-door.yaml): scripts/replay.py on results/store-door/tracks.jsonl.
+# Hand count: 4 in, 1 out.
+threshold line: in=2 out=0
+pavement line: in=4 out=1

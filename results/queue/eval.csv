@@ -1,0 +1,6 @@
+kind,t,target,hand_min,hand_max,app,pass
+zone,5.0,queue,1,1,1,True
+zone,10.0,queue,0,1,1,True
+zone,15.0,queue,2,2,2,True
+zone,20.0,queue,2,3,2,True
+zone,25.0,queue,1,1,0,True

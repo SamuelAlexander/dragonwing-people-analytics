@@ -1,0 +1,5 @@
+{"event": "line_cross", "scene": "store-door", "t": 2.37, "line": "doors", "track": 1, "direction": "in", "ins": 1, "outs": 0, "inside": 1, "source": "clip.mp4", "frame": 70}
+{"event": "line_cross", "scene": "store-door", "t": 3.6, "line": "doors", "track": 2, "direction": "in", "ins": 2, "outs": 0, "inside": 2, "source": "clip.mp4", "frame": 107}
+{"event": "line_cross", "scene": "store-door", "t": 12.81, "line": "doors", "track": 4, "direction": "in", "ins": 3, "outs": 0, "inside": 3, "source": "clip.mp4", "frame": 383}
+{"event": "line_cross", "scene": "store-door", "t": 14.25, "line": "doors", "track": 5, "direction": "in", "ins": 4, "outs": 0, "inside": 4, "source": "clip.mp4", "frame": 426}
+{"event": "line_cross", "scene": "store-door", "t": 18.35, "line": "doors", "track": 5, "direction": "out", "ins": 4, "outs": 1, "inside": 3, "source": "clip.mp4", "frame": 549}

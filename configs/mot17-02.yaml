@@ -1,0 +1,21 @@
+# MOT17-02, people crossing a large square. Counted against ground truth only, never
+# shown: the footage comes from a third-party video whose terms we have not checked.
+# MOTChallenge data, CC BY-NC-SA 3.0.
+name: mot17-02
+title: Square (MOT17-02)
+camera: CAM 11
+confidence: 30
+zones:
+  - name: square
+    label: Near half of the square
+    # Unchanged top edge (the far crowd stands at y 0.42-0.555); bottom edge 0.95 so a person
+    # cut by the frame bottom is out for the ground truth and the app alike.
+    polygon: [[0.00, 0.60], [1.00, 0.60], [1.00, 0.95], [0.00, 0.95]]
+lines:
+  - name: square
+    label: Square
+    # Top end at the zone's top edge: at 0.58 (0.559 with the 5 % end tolerance) it reached the
+    # lower fringe of the far crowd (0.555).
+    a: [0.50, 0.60]
+    b: [0.50, 1.00]
+    in_dir: right

@@ -1,0 +1,14 @@
+# Time at a service counter (a cash desk or an ATM zone).
+# Neutral wording on purpose: the app reports how long someone has stood at the counter,
+# never why. A real desk would use a limit of minutes; 10 s fits the 17 s clip.
+name: counter
+title: Check-in counters
+camera: CAM 03
+confidence: 30
+# Geometry from the review of 2026-12-10 (drawn on the empty scene and every foot point).
+zones:
+  - name: counter
+    label: At counter
+    polygon: [[0.24, 0.565], [0.48, 0.565], [0.48, 0.67], [0.24, 0.67]]   # floor in front of this desk only
+    dwell_limit_s: 10
+    grace_s: 2.0

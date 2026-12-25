@@ -1,0 +1,13 @@
+{
+  "event": "tailgate",
+  "scene": "doorway",
+  "t": 2.96,
+  "line": "door",
+  "tracks": [
+    1,
+    2
+  ],
+  "gap_s": 1.04,
+  "source": "clip.mp4",
+  "frame": 70
+}

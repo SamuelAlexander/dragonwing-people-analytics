@@ -1,0 +1,11 @@
+{"event": "line_cross", "scene": "door", "t": 2.42, "line": "entrance", "track": 6, "direction": "in", "ins": 1, "outs": 0, "inside": 1, "source": "clip.mp4", "frame": 57}
+{"event": "line_cross", "scene": "door", "t": 2.88, "line": "entrance", "track": 6, "direction": "out", "ins": 1, "outs": 1, "inside": 0, "source": "clip.mp4", "frame": 68}
+{"event": "line_cross", "scene": "door", "t": 3.59, "line": "entrance", "track": 11, "direction": "out", "ins": 1, "outs": 2, "inside": 0, "source": "clip.mp4", "frame": 85}
+{"event": "line_cross", "scene": "door", "t": 15.64, "line": "entrance", "track": 12, "direction": "in", "ins": 2, "outs": 2, "inside": 0, "source": "clip.mp4", "frame": 374}
+{"event": "line_cross", "scene": "door", "t": 18.52, "line": "entrance", "track": 9, "direction": "in", "ins": 3, "outs": 2, "inside": 1, "source": "clip.mp4", "frame": 443}
+{"event": "line_cross", "scene": "door", "t": 35.16, "line": "entrance", "track": 9, "direction": "in", "ins": 4, "outs": 2, "inside": 2, "source": "clip.mp4", "frame": 842}
+{"event": "line_cross", "scene": "door", "t": 35.99, "line": "entrance", "track": 2, "direction": "in", "ins": 5, "outs": 2, "inside": 3, "source": "clip.mp4", "frame": 862}
+{"event": "line_cross", "scene": "door", "t": 47.55, "line": "entrance", "track": 41, "direction": "in", "ins": 6, "outs": 2, "inside": 4, "source": "clip.mp4", "frame": 1139}
+{"event": "line_cross", "scene": "door", "t": 77.04, "line": "entrance", "track": 2, "direction": "in", "ins": 7, "outs": 2, "inside": 5, "source": "clip.mp4", "frame": 1846}
+{"event": "line_cross", "scene": "door", "t": 79.37, "line": "entrance", "track": 35, "direction": "in", "ins": 8, "outs": 2, "inside": 6, "source": "clip.mp4", "frame": 1902}
+{"event": "line_cross", "scene": "door", "t": 81.83, "line": "entrance", "track": 61, "direction": "in", "ins": 9, "outs": 2, "inside": 7, "source": "clip.mp4", "frame": 1961}

@@ -1,0 +1,27 @@
+# Fitting-room occupancy from a corridor camera. The camera sees the
+# corridor and the fitting-room entrance, never inside a booth: occupancy is people
+# through the entrance minus people out, and the corridor zone times the wait outside.
+# ILLUSTRATION ONLY: no footage exists for this scene, so the line and zone are drawn on no
+# real floor and nothing about this scene is measured. It runs only in a scenario test
+# (scripts/tests). Redraw both on the first real frame.
+name: fitting-room
+title: Fitting rooms
+camera: CAM 06
+confidence: 30
+lines:
+  - name: entrance
+    label: Fitting rooms
+    a: [0.55, 0.70]
+    b: [0.80, 0.70]
+    in_dir: up
+    occupancy: true
+    occupancy_label: Inside
+    capacity: 4
+zones:
+  - name: corridor
+    label: Waiting
+    # top edge 0.05 below the line (was 0.02, the line's own hysteresis margin);
+    # bottom edge inside the frame (was 1.00, where the frame cuts feet off)
+    polygon: [[0.19, 0.75], [0.86, 0.75], [0.94, 0.97], [0.11, 0.97]]
+    dwell_limit_s: 120
+    min_stay_s: 5

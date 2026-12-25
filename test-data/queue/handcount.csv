@@ -1,0 +1,6 @@
+kind,t,target,hand_min,hand_max
+zone,5.0,queue,1,1
+zone,10.0,queue,0,1
+zone,15.0,queue,2,2
+zone,20.0,queue,2,3
+zone,25.0,queue,1,1

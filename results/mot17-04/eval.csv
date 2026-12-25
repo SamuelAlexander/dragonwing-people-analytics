@@ -1,0 +1,11 @@
+kind,target,truth,app,frames
+line_in,street,8,6,1050
+line_out,street,5,4,1050
+line_matched,all,13,10,1050
+line_missed,all,0,3,1050
+line_extra,all,0,0,1050
+zone_mean,street,3.62,3.27,1050
+zone_mae,street,0,0.53,1050
+zone_within_1_pct,street,100,97.4,1050
+zone_exact_pct,street,100,49.9,1050
+zone_max_err,street,0,3,1050

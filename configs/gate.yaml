@@ -1,0 +1,19 @@
+# Passengers through a ticket gate, and two people through within one gate cycle.
+# The app counts crossings and flags two "in" crossings
+# closer together than tailgate_s. It cannot tell whether both people paid, so the
+# overlay says what it saw ("Two through together"), not why.
+name: gate
+title: Ferry terminal gates
+camera: CAM 04
+confidence: 30
+# Geometry from the review of 2026-12-10 (drawn on the empty scene and every foot point).
+lines:
+  - name: gates
+    label: Gates
+    a: [0.40, 0.61]     # first tile row in front of the turnstiles, left end of the bank
+    b: [0.58, 0.61]     # right end of the bank, before the column
+    in_dir: down
+    tailgate_s: 1.5
+    tailgate_lane: 0.15  # both crossings this close along the line (share of its length):
+                         # narrower than the bank, so passengers at different gates at once
+                         # are not flagged. Use 1.0 for a line across a single door or lane.

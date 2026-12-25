@@ -1,0 +1,2 @@
+# python3 scripts/replay.py results/waiting-room/tracks.jsonl --scene configs/waiting-room.yaml, zone events summarised
+zone_enter events=42 track_ids=18 zone_exit events=37 longest_stay_s=21.7 dwell_over=1

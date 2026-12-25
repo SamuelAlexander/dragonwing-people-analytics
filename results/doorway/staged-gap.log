@@ -1,0 +1,14 @@
+# The staged walk behind the AI-generated doorway clip (Blender layout, 24 FPS): when the bottom
+# center of each figure's box passes the counting line of configs/doorway.yaml, in the picture.
+# frame (from 1), x, y of the bottom center, distance past the line in frame heights
+leader frame 39: 0.468 0.672 -0.0154
+leader frame 40: 0.468 0.661 -0.0042
+leader frame 41: 0.467 0.633 +0.0235
+leader frame 42: 0.466 0.607 +0.0499
+follower frame 55: 0.525 0.686 -0.0433
+follower frame 56: 0.523 0.660 -0.0168
+follower frame 57: 0.522 0.628 +0.0151
+follower frame 58: 0.520 0.614 +0.0292
+crossings at frames 41 and 57: 16 frames = 0.67 s
+(on the floor of the layout the two walkers pass the sill at 1.35 and 2.15 s, 0.80 s apart; the picture's figure
+ is the one to compare with the app, which sees only the picture)

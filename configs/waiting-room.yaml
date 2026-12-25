@@ -1,0 +1,19 @@
+# Waiting-room occupancy and long waits.
+# Aggregate numbers only: how many people are waiting and how many have waited longer
+# than the limit. Nobody is identified.
+name: waiting-room
+title: Waiting area
+camera: CAM 02
+confidence: 30
+zones:
+  - name: seats
+    label: Waiting
+    # Box bottoms, not floor: the seats hide most feet. The polygon is drawn round where the
+    # boxes of people seated in the two near rows end (shoes of the near row at y 0.64-0.69,
+    # the next row cut by a seat back at y 0.56-0.60). Top edge below the seat-back tops
+    # (y 0.46-0.53), where far sitters and people walking behind the rows are cut off.
+    # Upper-left notch: people standing in the aisle at the end of the row.
+    polygon: [[0.575, 0.545], [0.90, 0.545], [0.90, 0.72], [0.53, 0.72], [0.53, 0.635], [0.575, 0.635]]
+    capacity: 6
+    dwell_limit_s: 20
+    grace_s: 2.0

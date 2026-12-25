@@ -1,0 +1,18 @@
+# Passengers along a departures hall. Two
+# flows cross the floor: along the barrier and away from the camera. The line is slanted
+# to cross both; walking right counts as in.
+name: terminal
+title: Departures hall
+camera: CAM 07
+confidence: 30
+lines:
+  - name: hall
+    label: Hall
+    # From the foot of the glass barrier (the pillar base, y 0.67) to the bottom of the frame:
+    # the whole floor people can walk on. Slanted so that both flows cross it at a wide
+    # angle: people walking right along the barrier and people walking away from the camera
+    # towards the departures entrance. Below y 0.92 feet are out of the frame; a box cut by
+    # the frame bottom still says which side of a steep line the person is on.
+    a: [0.46, 0.67]
+    b: [0.56, 1.00]
+    in_dir: right

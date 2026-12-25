@@ -1,0 +1,6 @@
+# zone 'floor' count at the hand-counted times, replayed through scene.py (confidence filter off)
+confidence 30 (scene): t27=9 t36=10 t45=11 t54=10
+confidence 15: t27=9 t36=10 t45=12 t54=10
+# the same, on the zone redrawn in the 2026-12-10 geometry review (configs/concourse.yaml)
+new zone, confidence 30 (scene): t27=9 t36=9 t45=11 t54=8
+new zone, confidence 15: t27=9 t36=8 t45=10 t54=8

@@ -1,0 +1,74 @@
+governor=schedutil
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+0:00:00.301018388   640     0x2c5f43e0 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.301172307   640     0x2c5f43e0 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.301234344   640     0x2c5f43e0 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.301353990   640     0x2c5f43e0 WARN                    v4l2 gstv4l2object.c:5409:gst_v4l2_object_probe_caps:<enc:src> Failed to probe pixel aspect ratio with VIDIOC_CROPCAP: Invalid argument
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 329 out of 329 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+0:00:01.401803209   640 0xffff3c000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.401841546   640 0xffff3c000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.403960323   640 0xffff3c001800 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.406597792   640 0xffff3c001800 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.406949853   640     0x2c5f43e0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.406971939   640     0x2c5f43e0 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.407228940   640 0xffff3c001800 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.407822637   640 0xffff3c000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mix> Latency query failed
+0:00:01.407849879   640 0xffff3c000b70 WARN              aggregator gstaggregator.c:2334:gst_aggregator_query_latency_unlocked:<mp4> Latency query failed
+0:00:01.411073388   640 0xffff3c003120 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<dec:sink> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:01.417196211   640 0xffff3c003550 WARN                    v4l2 gstv4l2object.c:2472:gst_v4l2_object_get_streamparm:<dec:src> VIDIOC_G_PARM failed
+0:00:01.418102175   640 0xffff3c003550 WARN                    v4l2 gstv4l2object.c:3570:gst_v4l2_object_reset_compose_region:<dec:src> Failed to set default compose rectangle with VIDIOC_S_SELECTION: Invalid argument
+0:00:01.418689205   640 0xffff3c0028c0 WARN         qtimlvconverter mlvconverter.c:1739:gst_ml_video_converter_translate_video_caps:<pre> Unsupported format: NV12, falling back to RGB!
+0:00:01.498366373   640 0xffff3c003550 WARN          v4l2bufferpool gstv4l2bufferpool.c:1386:gst_v4l2_buffer_pool_dqbuf:<dec:pool0:src> Driver should never set v4l2_buffer.field to ANY
+frame: 1920x1080
+EVENT {"event": "zone_enter", "scene": "queue", "t": 0.08, "zone": "queue", "track": 1, "source": "clip.mp4", "frame": 1}
+0:00:01.627483023   640 0xffff3c000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.627517453   640 0xffff3c000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.627576104   640 0xffff3c000fa0 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<enc:src> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:01.627661268   640 0xffff3c000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.627665591   640 0xffff3c000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.627686999   640 0xffff3c000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.627690854   640 0xffff3c000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.627701844   640 0xffff3c000fa0 WARN              video-info video-info.c:240:validate_chroma_site: chroma-site only makes sense for YUV formats, ENCODED is none
+0:00:01.627704761   640 0xffff3c000fa0 WARN              video-info video-info.c:549:gst_video_info_from_caps: invalid chroma-site, using default
+0:00:01.635842706   640 0xffff3c000fa0 WARN          v4l2bufferpool gstv4l2bufferpool.c:882:gst_v4l2_buffer_pool_start:<enc:pool0:src> Uncertain or not enough buffers, enabling copy threshold
+0:00:01.647592734   640 0xffff3c0046a0 WARN          v4l2bufferpool gstv4l2bufferpool.c:1386:gst_v4l2_buffer_pool_dqbuf:<enc:pool0:src> Driver should never set v4l2_buffer.field to ANY
+EVENT {"event": "zone_exit", "scene": "queue", "t": 2.92, "zone": "queue", "track": 1, "stay_s": 1.3, "source": "clip.mp4", "frame": 72}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 3.84, "zone": "queue", "track": 3, "source": "clip.mp4", "frame": 95}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 7.56, "zone": "queue", "track": 3, "stay_s": 2.2, "source": "clip.mp4", "frame": 188}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 7.72, "zone": "queue", "track": 14, "source": "clip.mp4", "frame": 192}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 8.64, "zone": "queue", "track": 15, "source": "clip.mp4", "frame": 215}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 10.0, "zone": "queue", "track": 6, "source": "clip.mp4", "frame": 249}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 10.64, "zone": "queue", "track": 15, "stay_s": 0.5, "source": "clip.mp4", "frame": 265}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 11.28, "zone": "queue", "track": 14, "stay_s": 2.0, "source": "clip.mp4", "frame": 281}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 12.36, "zone": "queue", "track": 6, "stay_s": 0.8, "source": "clip.mp4", "frame": 308}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 13.96, "zone": "queue", "track": 1, "source": "clip.mp4", "frame": 348}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 14.76, "zone": "queue", "track": 22, "source": "clip.mp4", "frame": 368}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 15.64, "zone": "queue", "track": 8, "source": "clip.mp4", "frame": 390}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 16.88, "zone": "queue", "track": 1, "stay_s": 1.4, "source": "clip.mp4", "frame": 421}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 18.04, "zone": "queue", "track": 8, "stay_s": 0.9, "source": "clip.mp4", "frame": 450}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 18.12, "zone": "queue", "track": 22, "stay_s": 1.8, "source": "clip.mp4", "frame": 452}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 18.56, "zone": "queue", "track": 8, "source": "clip.mp4", "frame": 463}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 19.12, "zone": "queue", "track": 22, "source": "clip.mp4", "frame": 477}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 20.12, "zone": "queue", "track": 14, "source": "clip.mp4", "frame": 502}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 20.28, "zone": "queue", "track": 16, "source": "clip.mp4", "frame": 506}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 20.6, "zone": "queue", "track": 28, "source": "clip.mp4", "frame": 514}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 22.0, "zone": "queue", "track": 8, "stay_s": 1.9, "source": "clip.mp4", "frame": 549}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 22.24, "zone": "queue", "track": 16, "stay_s": 0.4, "source": "clip.mp4", "frame": 555}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 22.48, "zone": "queue", "track": 28, "stay_s": 0.4, "source": "clip.mp4", "frame": 561}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 23.24, "zone": "queue", "track": 22, "stay_s": 2.6, "source": "clip.mp4", "frame": 580}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 23.96, "zone": "queue", "track": 14, "stay_s": 2.3, "source": "clip.mp4", "frame": 598}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 24.88, "zone": "queue", "track": 6, "source": "clip.mp4", "frame": 621}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 26.44, "zone": "queue", "track": 16, "source": "clip.mp4", "frame": 660}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 26.44, "zone": "queue", "track": 4, "source": "clip.mp4", "frame": 660}
+EVENT {"event": "zone_enter", "scene": "queue", "t": 27.52, "zone": "queue", "track": 29, "source": "clip.mp4", "frame": 687}
+EVENT {"event": "zone_exit", "scene": "queue", "t": 27.64, "zone": "queue", "track": 6, "stay_s": 1.2, "source": "clip.mp4", "frame": 690}
+frames=697 wall=11.7s end-to-end=59.6 FPS overlay=8.9 ms/frame
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+Thu Dec 10 2026 07:28:05.932123: WARNING: Non-GPU dev. Using default alignment of 128
+Thu Dec 10 2026 07:28:05.961844: Initilized EGL display version: 1.5
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

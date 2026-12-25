@@ -1,0 +1,3 @@
+# gate crossings with the line's ID-swap check on (as shipped) and off; replay of results/gate/tracks.jsonl
+swap_check=on crossings=2 11.14s track 3 in; 15.85s track 11 in
+swap_check=off crossings=6 5.71s track 5 out; 6.57s track 19 out; 11.14s track 3 in; 12.15s track 11 out; 15.85s track 11 in; 16.05s track 19 out

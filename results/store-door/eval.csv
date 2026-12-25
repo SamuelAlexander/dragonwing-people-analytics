@@ -1,0 +1,3 @@
+kind,t,target,hand_min,hand_max,app,pass
+line_in,,doors,4,4,4,True
+line_out,,doors,1,1,1,True

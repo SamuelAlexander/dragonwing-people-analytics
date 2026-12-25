@@ -1,0 +1,4 @@
+# tailgate_lane tried on the doorway clip (AI-generated) from its saved board tracks: scripts/replay.py results/doorway/tracks.jsonl --scene <configs/doorway.yaml with tailgate_lane changed>
+tailgate_lane=0.15 in=2 alerts=0
+tailgate_lane=0.35 in=2 alerts=1
+tailgate_lane=1.0 in=2 alerts=1

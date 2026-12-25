@@ -1,0 +1,15 @@
+# Shoppers through a store's sliding doors.
+# Walking from the pavement into the doorway counts as in.
+name: store-door
+title: Store entrance
+camera: CAM 09
+confidence: 30
+# Geometry from the review of 2026-12-10 (drawn on the empty scene and every foot point).
+lines:
+  - name: doors
+    label: Doors
+    a: [0.20, 0.775]    # pavement at the foot of the wooden column, left of the doors
+    b: [0.48, 0.97]     # pavement in front of the planter, right of the doors
+    in_dir: right
+    occupancy: true
+    occupancy_label: In the store

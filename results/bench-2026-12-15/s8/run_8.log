@@ -1,0 +1,38 @@
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+0:00:00.390406615  1782     0x3d5e1340 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.390680873  1782     0x3d5e1340 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.390751859  1782     0x3d5e1340 WARN                    v4l2 gstv4l2object.c:2870:gst_v4l2_object_probe_caps_for_format_and_size:<enc:sink> no range added, leaving default
+0:00:00.390908727  1782     0x3d5e1340 WARN                    v4l2 gstv4l2object.c:5409:gst_v4l2_object_probe_caps:<enc:src> Failed to probe pixel aspect ratio with VIDIOC_CROPCAP: Invalid argument
+INFO: Initialized TensorFlow Lite runtime.
+ERROR: Restored original execution plan after delegate application failure.
+0:00:00.472795520  1782     0x3d5e1340 WARN        ml-tflite-engine ml-tflite-engine-c-api.cc:803:gst_ml_tflite_engine_new: Failed to modify graph with delegate!
+0:00:00.474724546  1782     0x3d5e1340 ERROR            qtimltflite mltflite.c:520:gst_ml_tflite_change_state:<infer> Failed to create engine!
+[IMSDK][[31mERROR[0m][PIPELINE][NOT_LINKED] parse:sink [sink, always] caps={video/x-h264}
+frames=0 wall=0.1s end-to-end=0.0 FPS overlay=0.0 ms/frame
+Traceback (most recent call last):
+  File "/home/qimsdk/people/scripts/people_app.py", line 674, in <module>
+    main()
+    ~~~~^^
+  File "/home/qimsdk/people/scripts/people_app.py", line 660, in main
+    pipeline.execute()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/qimsdk/_pipeline.py", line 1113, in execute
+    self.start().wait().stop()
+    ~~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/qimsdk/_pipeline.py", line 1020, in start
+    raise RuntimeError("Failed to set pipeline to PLAYING")
+RuntimeError: Failed to set pipeline to PLAYING
+ <E> IDspTransport: Unknown rpc status 0x000003ff
+ <E> openSessionForPriority failed: devKey={deviceId=0 coreId=0 pdId=0} priority=100 effId=3 realId=0 processDomain=0 devType=0 status=0xffffffff uri=file:///libQnnHtpV73Skel.so?qnn_2_50_0_skel_handle_invoke&_modver=1.0&_dom=cdsp
+ <E> DspTransport.openSession qnn_open failed, 0xffffffff, prio 100
+ <E> IDspTransport: Unknown rpc status 0x000003ff
+ <E> DspTransport.getHandle failed, error 0xffffffff
+ <E> createDspTransportInstance failed to config transport object
+ <E> error in creation of transport instance
+ <E> Failed to create transport for device, error: 1002
+ <E> Failed to load skel, error: 1002
+ <E> Transport layer setup failed: 14001
+ <E> Failed to parse default platform info: 14001
+ <E> Failed to load default platform info: 14001
+ <E> Failed to parse platform config: 14001
