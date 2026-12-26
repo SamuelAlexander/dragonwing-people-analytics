@@ -15,7 +15,7 @@
 set -euo pipefail
 
 NAME=${NAME:-qimsdk-people}
-IMAGE=artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:latest
+IMAGE=artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:2.1.0
 PROJECT=${1:-$HOME/projects/dragonwing-people-analytics}
 SAMPLES=$HOME/Downloads/qimsdk_samples
 
