@@ -64,7 +64,7 @@ if [ -z "$ARGS" ] || want reels; then
   cut media/readme_scenes_4x3.mp4 queue 10 0.1 5.8          # each scene's seconds in the reel
   cut media/readme_scenes_4x3.mp4 waiting-alert 10 6.1 5.5
   cut media/readme_scenes_4x3.mp4 store-door 10 12.1 5.8
-  cut media/readme_scenes_4x3.mp4 doorway 10 24.6 4.4 255   # AI-generated: the label is in the picture
+  cut media/readme_scenes_4x3.mp4 doorway 10 24.6 4.4 255   # AI-generated: the README says so beside it
   cut media/readme_scenes_4x3.mp4 concourse 10 35.2 5.8
   cut media/readme_mot17_4x3.mp4 mot17-street 8 0.1 8
 fi

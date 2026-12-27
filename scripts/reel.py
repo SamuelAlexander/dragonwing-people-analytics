@@ -56,12 +56,12 @@ STOCK = [
     ("waiting-room", 16.0, 6.0, "Amber while the 20 s timer runs,\nred once a stay passes it.", "bl"),
     ("store-door", 10.5, 6.0, "A line on the pavement counts\nshoppers in and out.", "tr2"),
     ("door", 30.0, 6.5, "The same line rule,\nfrom a different YAML file.", "tr2"),
-    ("doorway", 0.4, 4.6, "Two people in within 1.5 s: an alert.\nAn AI-generated clip: it shows\nthe rule, not its accuracy.", "tr2"),
+    ("doorway", 0.4, 4.6, "Two people in within 1.5 s: an alert.\nThis clip shows the rule,\nnot its accuracy.", "tr2"),
     ("terminal", 4.0, 6.0, "A line across the hall counts\npassengers through to departures.", "tr2"),
     ("concourse", 10.0, 6.0, "The hardest scene: far and\nhalf-hidden people are missed.", "tr2"),
 ]
-# written in the picture for the scene's whole length: this footage is not real
-TAGS = {"doorway": "AI-generated"}
+# text written in the picture for a scene's whole length, by scene name; none now
+TAGS = {}
 MOT17 = [
     ("mot17-04", 10.0, 10.0, "The app's count against\nMOT17's labels.", "tr2"),
 ]

@@ -37,7 +37,7 @@ clip from `test-data/<scene>/clip.mp4` (not committed).
 |---|---|---|---|
 | doorway | Plain figures staged in Blender (camera, paths and timing), painted by the video model HappyWan (Alibaba) at 720p through the Runway API, 2026-12-25 | 5 s, 24 FPS | How the rule for two people through together works |
 
-Every picture and video made from it carries a small "AI-generated" label. It shows how the rule works;
+The guide says in words, beside the clip, that it is AI-generated. It shows how the rule works;
 no accuracy figure in this guide comes from it. Runway's terms (updated 2026-10-23, read 2026-12-25) claim no
 ownership of the output and allow commercial use: https://runway.com/terms-of-use
 
