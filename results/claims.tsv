@@ -60,3 +60,4 @@ concourse-short	2 frames	derived	-	-	results/concourse/eval.csv: t = 27 and 54 s
 doorway-gap	1.0 s	measured	results/doorway/events/events.jsonl	"gap_s": 1.04	run_scenes.sh doorway, 2026-12-25: the tailgate event on the AI-generated clip
 doorway-staged	0.67 s	derived	-	-	results/doorway/staged-gap.log: the two boxes' bottom centers cross the sill at frames 41 and 57, 16 frames at 24 FPS
 lane-default	0.15	config	scripts/scene.py	tailgate_lane: float = 0.15	the default share of the line; results/doorway/lane.log: 2 in and no alert with it on the doorway clip
+dl_size	1 GB	estimate	-	-	download size of qimsdk-python:2.1.0: its layers add up to 1,028,457,914 bytes in the registry's manifest, 28 Dec 2026

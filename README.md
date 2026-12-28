@@ -7,7 +7,7 @@ Queues, waiting rooms, shop doors and station halls from the same pipeline, with
 **Software:** Qualcomm IMSDK 2.1, the Docker image with its Python App Builder  
 **Model:** YOLOX w8a8 from Qualcomm's IMSDK samples, no training  
 **Difficulty:** Intermediate  
-**Time:** About 2 hours, most of it downloads (the IMSDK container is 4.0 GB)  
+**Time:** About 2 hours, most of it downloads (the IMSDK container is 1 GB)  
 **Repository:** https://github.com/SamuelAlexander/dragonwing-people-analytics
 
 ![Eight seconds of four camera views running at once on the board, tiled two by two above a dashboard: people walking through the front lanes of an airport security queue, people seated in an airport waiting area, shoppers walking into a store past a counting line on the pavement, and passengers walking along a departures hall past a slanted counting line. Zones are cyan areas with a solid edge and counting lines are cyan. People the scene counts get a blue box with their time in the zone, and everyone else light corner marks. In the waiting area, where a stay has a 20-second limit, the box and the time are amber while the timer runs. Nobody passes the limit in these eight seconds; a stay that did would turn red. The dashboard lists each camera's numbers and the latest events, such as one in at the doors, one in at the hall and a person leaving the queue after 0:02](images/hero.gif)
@@ -142,7 +142,7 @@ On the board:
    sudo curl -fL --retry 5 --retry-delay 10 -o /etc/docker/env/qimsdk.env "https://git.codelinaro.org/clo/le/sdk-tools/-/raw/fcc71f5f12791f77d8174cb5772eab6c785578d7/qimsdk-debian/env/qcs9075_ubuntu_desktop_qimsdk.env?inline=false"
    ```
 
-3. Pull the image, about 4 GB, and Qualcomm's sample models and labels, which land in `~/Downloads/qimsdk_samples`:
+3. Pull the image, a 1 GB download that takes about 4 GB on disk, and Qualcomm's sample models and labels, which land in `~/Downloads/qimsdk_samples`:
 
    ```bash
    sudo docker pull artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:2.1.0
