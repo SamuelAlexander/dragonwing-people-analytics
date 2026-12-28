@@ -134,7 +134,7 @@ On the board:
    sudo apt install docker.io qcom-fastrpc1 mosquitto mosquitto-clients git curl
    ```
 
-2. Add Qualcomm's device and environment files for the IQ-9075, from [Qualcomm's Docker page](https://imsdkdocs.qualcomm.com/advanced/docker). They tell Docker what the container may use.
+2. Add Qualcomm's device and environment files for the IQ-9075, from [Qualcomm's Docker page for image 2.1.0](https://imsdkdocs.qualcomm.com/archives/2.0.0/advanced/docker). They tell Docker what the container may use.
 
    ```bash
    sudo mkdir -p /etc/cdi /etc/docker/env
