@@ -116,7 +116,7 @@ A track ID is not an identity. In a crowd the tracker can hand a person's ID to 
 ## What you need
 
 - A Dragonwing IQ-9075 EVK running Ubuntu 24.04, set up with [Qualcomm's guide](https://dragonwingdocs.qualcomm.com/Ubuntu/devices/iq9075-evk/set-up-the-device), and SSH access to it
-- About 8 GB of free disk on the board: the container image takes 4.0 GB, Qualcomm's sample models 691 MB and the seven clips 221 MB, plus room for the videos the app writes
+- About 8 GB of free disk on the board: the container image takes 4.0 GB, Qualcomm's sample models and videos 778 MB and the seven clips 221 MB, plus room for the videos the app writes
 - Test video: the stock clips in `test-data/SOURCES.md`, or your own H.264 footage from a fixed camera
 - A computer with Python 3 and `ffmpeg` for Steps 4 and 5, with a virtual environment in the repository folder: `python3 -m venv .venv && . .venv/bin/activate && pip install pyyaml numpy opencv-python pillow`
 - Optional: a USB webcam for Step 8
@@ -131,7 +131,7 @@ On the board:
 
    ```bash
    sudo apt update
-   sudo apt install docker.io mosquitto mosquitto-clients git curl
+   sudo apt install docker.io qcom-fastrpc1 mosquitto mosquitto-clients git curl
    ```
 
 2. Add Qualcomm's device and environment files for the IQ-9075, from [Qualcomm's Docker page](https://imsdkdocs.qualcomm.com/advanced/docker). They tell Docker what the container may use.
@@ -166,7 +166,7 @@ On the board:
 
 ## Step 2: get the clips
 
-Download each clip from its page in `test-data/SOURCES.md` (1080p where offered) and save it as `test-data/<scene>/clip.mp4` on the board, and on your computer for Steps 4 and 5. Their licenses don't let me include the files.
+Download each clip from its page in `test-data/SOURCES.md` (1080p where offered; skip `counter`, which I withdrew) and save it as `test-data/<scene>/clip.mp4` on the board, and on your computer for Steps 4 and 5. Their licenses don't let me include the files.
 
 **Gotcha:** the board's hardware decoder refuses H.264 labeled `progressive-high`, which most stock clips use, and GStreamer stops before the first frame with "not-linked". The app relabels it as High with `capssetter`, and it decodes fine.
 
@@ -183,7 +183,7 @@ sudo docker exec qimsdk-people python3 /home/qimsdk/people/scripts/people_app.py
   --log /home/qimsdk/people/results/queue/tracks.jsonl
 ```
 
-You get the annotated MP4, an `events.jsonl`, a JPEG snapshot of each notable event, and `tracks.jsonl`, the tracker's raw output for Steps 4 and 5. The last line printed is the speed; for the queue clip on my board, `frames=697 wall=6.1s end-to-end=113.7 FPS overlay=4.9 ms/frame` (start-up included, governor not pinned). `./scripts/run_scenes.sh` does the same for every scene that has a clip.
+You get the annotated MP4, an `events.jsonl`, a JPEG snapshot of each notable event, and `tracks.jsonl`, the tracker's raw output for Steps 4 and 5. The line that starts with `frames=` is the speed; for the queue clip on my board, `frames=697 wall=6.1s end-to-end=113.7 FPS overlay=4.9 ms/frame` (start-up included, governor not pinned). `./scripts/run_scenes.sh` does the same for every scene that has a clip.
 
 ![The queue scene's output: the front lanes of an airport security queue as a cyan zone, a person walking through it in a blue box with their time, and In queue 1](images/queue.gif)
 
@@ -255,10 +255,12 @@ curl -LO https://motchallenge.net/data/MOT17Labels.zip && unzip -q MOT17Labels.z
 Then, from the repository folder (`prepare` needs `ffmpeg`):
 
 ```bash
+python3 scripts/mot_eval.py prepare MOT17-02
 python3 scripts/mot_eval.py prepare MOT17-04
+python3 scripts/mot_eval.py prepare MOT17-09
 ```
 
-`prepare` makes `test-data/mot17-04/clip.mp4` and turns the labels into a track log in the app's format. Copy the clip to the board with `scp`, run it there (`./scripts/run_scenes.sh mot17-04`), bring `results/mot17-04/tracks.jsonl` back and score it:
+For MOT17-04, `prepare` makes `test-data/mot17-04/clip.mp4` and turns the labels into a track log in the app's format. On the board, make the folder with `mkdir -p test-data/mot17-04`. Copy the clip into it with `scp`, run it there (`./scripts/run_scenes.sh mot17-04`), bring `results/mot17-04/tracks.jsonl` back and score it:
 
 ```bash
 python3 scripts/mot_eval.py eval mot17-04
@@ -323,7 +325,7 @@ A stream that stays above 30 FPS while the others run could have been a live cam
 
 ![A line chart of the slowest stream's FPS against streams at once, from 6 to 12. 1 NPU core: 37.8 at 6 and 32.4 at 7. Both NPU cores: 54.0 at 6 falling to 39.0 at 8, 34.2 at 9, 30.7 at 10, 26.9 at 11 and 25.6 at 12, crossing a dashed 30 FPS line between 10 and 11. Both cores with IMSDK's overlay: 32.8 at 12](images/streams.png)
 
-By default every copy runs on the same NPU core, which shares out about 220 frames a second: seven copies fit, and an 8th fails to load the model. `--split` alternates between the two cores, and ten streams then hold 30 FPS or more each.
+By default every copy runs on the same NPU core, which shares out about 220 frames a second: on kernel 6.8.0-1093 seven copies fit, and an 8th fails to load the model. 6.8.0-1096 loads an 8th too, but then none of them holds 30 FPS. `--split` alternates between the two cores, and ten streams then hold 30 FPS or more each.
 
 After that the CPU runs out, and most of it goes on my overlay, drawn in Python: from about 4 ms a frame with one stream to 18 to 22 ms with twelve. With IMSDK's own plain overlay (`--overlay native`) twelve streams held 32.8 FPS. With thirteen, every stream stopped early.
 
@@ -457,6 +459,7 @@ dragonwing-people-analytics/
 │   ├── wall_run.sh          four scenes at once, for the clip at the top
 │   ├── run_scenes.sh        every scene on its clip
 │   ├── streams.sh           many copies of the app at once
+│   ├── all_at_once.py       each stream's FPS while all of them run
 │   ├── start_container.sh   starts the IMSDK container for this project
 │   ├── board_facts.sh       the image size and IMSDK defaults this guide quotes
 │   └── tests/               the rules on synthetic tracks, no board needed
@@ -477,7 +480,7 @@ dragonwing-people-analytics/
 | Counts flicker around a zone's edge | The edge runs through where people stand. Move it into empty floor (Step 4) |
 | A line misses people you can see crossing | The line is where people are too small to track. Move it to where `footprints.py` shows dense dots |
 | An extra stream fails with "Failed to modify graph with delegate!" and "Failed to create engine!" | That NPU core is full. Use `--split`, or `--npu-core` per stream |
-| Streams fail with "Cannot allocate memory" or "Failed to create element" for `v4l2h264dec` | Killed runs can leave the video driver's sessions open until none are left. Reboot the board, and stop runs with Ctrl-C |
+| Streams fail with "Cannot allocate memory" or "Failed to create element" for `v4l2h264dec` | Killed runs can leave the video driver's sessions open until none are left. Reboot the board. Let a run on a file finish by itself: Ctrl-C doesn't stop it cleanly. Stop a webcam run (Step 8) with Ctrl-C |
 | The pipeline stops after a frame or two, with no error | An exception in a Python callback. Look for a `Traceback` above the summary line |
 | No webcam found | It was plugged in after the container started. Run `./scripts/start_container.sh` again |
 
