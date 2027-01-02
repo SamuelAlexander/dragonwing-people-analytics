@@ -325,7 +325,7 @@ A stream that stays above 30 FPS while the others run could have been a live cam
 
 ![A line chart of the slowest stream's FPS against streams at once, from 6 to 12. 1 NPU core: 37.8 at 6 and 32.4 at 7. Both NPU cores: 54.0 at 6 falling to 39.0 at 8, 34.2 at 9, 30.7 at 10, 26.9 at 11 and 25.6 at 12, crossing a dashed 30 FPS line between 10 and 11. Both cores with IMSDK's overlay: 32.8 at 12](images/streams.png)
 
-By default every copy runs on the same NPU core, which shares out about 220 frames a second: on kernel 6.8.0-1093 seven copies fit, and an 8th fails to load the model. 6.8.0-1096 loads an 8th too, but then none of them holds 30 FPS. `--split` alternates between the two cores, and ten streams then hold 30 FPS or more each.
+By default every copy runs on the same NPU core, which shares out about 220 frames a second: on kernel 6.8.0-1093 seven copies fit, and an 8th fails to load the model. 6.8.0-1096 loads an 8th too, but then none of them holds 30 FPS. `--split` alternates between the two cores, and ten streams then run at 33 FPS on average. The slowest of the ten held 30.7 and 30.8 FPS in two runs on 6.8.0-1093, and between 27.0 and 31.4 FPS in five runs on 6.8.0-1096, two of them without pinning the governor.
 
 After that the CPU runs out, and most of it goes on my overlay, drawn in Python: from about 4 ms a frame with one stream to 18 to 22 ms with twelve. With IMSDK's own plain overlay (`--overlay native`) twelve streams held 32.8 FPS. With thirteen, every stream stopped early.
 
@@ -385,7 +385,7 @@ The street's zone, frame by frame. The app is never more than three people away.
 |---|---|
 | A 1080p stream alone, end to end with rules and overlay | 144.3 FPS |
 | 1080p file streams that each hold 30 FPS, 1 NPU core | 7 |
-| 1080p file streams that each hold 30 FPS, both NPU cores | 10 |
+| Ten 1080p file streams, both NPU cores | 33 FPS on average, the slowest stream 27.0 to 30.8 FPS |
 | The same with IMSDK's native overlay | 12 (14 failed) |
 
 ## Two people through a door
